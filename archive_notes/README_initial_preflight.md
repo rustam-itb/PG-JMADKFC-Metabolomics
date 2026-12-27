@@ -1,0 +1,8 @@
+# PG-JMADKFC FR.1 — recovered source and implementation preflight
+Checkpoint R4f. This is a compact reproducibility bundle, NOT all historical outputs and NOT a completed tuning experiment. Historical operational JSONL files are excerpts containing exactly one replay record each; full archives remain separate. Original source files used by the preflight are unchanged. FR implementation is new and not final-locked.
+
+## Run
+Use archived AMD environment (see environment_amd.json) and execute `python FR1_implementation/launch_preflight.py` from the extracted root. This runs two historical reference replays plus nine synthetic training fits. It does not execute screening or select any hyperparameter. The synthetic matrix is generated in the test code; it is not an independent metabolomics dataset. Numerical equality is environment-specific. `FR1_implementation/preflight_results.json` records actual results; `source_environment_audit.json` records all checked hashes and environment equality.
+
+## Next prerequisites
+Freeze a manifest of at least two independent untouched cohorts before screening. Confirm provenance/identity, licensing, labels, preparation and availability without outcome-based trial runs. Implement and test full screening runner, post-fit scoring, candidate gates, complete seed audit and source/config lock. Follow R4f/FINAL_TUNING_PROTOCOL.md exactly. No FR screening results are present, no final superiority claims, no method freeze. Fair baseline selection is mandatory in the primary protocol; historical baseline locks may be reported separately. Keep every experiment record. Do not expand grid after outcomes.

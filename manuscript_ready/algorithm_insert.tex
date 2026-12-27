@@ -1,0 +1,10 @@
+% Simplified Algorithm 1 replacement; adapt to the journal's algorithm environment.
+\paragraph{Algorithm: PG-JMADKFC (fixed configuration).}
+\textit{Input:} observed intensities $X$, observation mask $O$, seed, fixed parameters. \textit{Output:} fuzzy membership matrix $U$, latent and decoded prototypes, completed profiles.
+\begin{enumerate}
+\item Create two disjoint observed-entry calibration masks. For each pilot, normalize on its training observations, initialize missing intensities to zero, and pretrain the mask-aware autoencoder for 100 epochs.
+\item For 50 joint epochs per pilot, alternate adaptive kernel bandwidth, membership and prototype updates with safeguarded neural updates. Capture decoder and decoded-prototype estimates at the epoch-50 snapshot; evaluate only on the corresponding observed-entry calibration mask.
+\item Pool calibration residuals and solve the constrained scalar mixing problem to obtain $\omega^*$. Freeze the coefficient.
+\item Initialize a fresh model on all outer observed entries; normalize using only those entries and pretrain for 100 epochs. For each of 200 joint epochs: (i) update the adaptive bandwidths, memberships and prototypes, (ii) compute the masked reconstruction and latent clustering losses, (iii) apply the safeguarded encoder direction and reconstruction-based decoder direction using Adam. After joint epoch 50, freeze the clipped calibrated completion target; after epochs 51--199 update only missing intensities by the detached damped rule.
+\item Recompute final memberships and prototypes using the final representation. Return the final membership matrix, decoded prototypes and completed data; preserve the original observed intensities and mask.
+\end{enumerate}

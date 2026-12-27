@@ -1,0 +1,373 @@
+dataset,index,feature,annotation_status
+MTBLS161,1,M1,alias; no biochemical interpretation
+MTBLS161,2,M2,alias; no biochemical interpretation
+MTBLS161,3,M3,alias; no biochemical interpretation
+MTBLS161,4,M4,alias; no biochemical interpretation
+MTBLS161,5,M5,alias; no biochemical interpretation
+MTBLS161,6,M6,alias; no biochemical interpretation
+MTBLS161,7,M7,alias; no biochemical interpretation
+MTBLS161,8,M8,alias; no biochemical interpretation
+MTBLS161,9,M9,alias; no biochemical interpretation
+MTBLS161,10,M10,alias; no biochemical interpretation
+MTBLS161,11,M11,alias; no biochemical interpretation
+MTBLS161,12,M12,alias; no biochemical interpretation
+MTBLS161,13,M13,alias; no biochemical interpretation
+MTBLS161,14,M14,alias; no biochemical interpretation
+MTBLS161,15,M15,alias; no biochemical interpretation
+MTBLS161,16,M16,alias; no biochemical interpretation
+MTBLS161,17,M17,alias; no biochemical interpretation
+MTBLS161,18,M18,alias; no biochemical interpretation
+MTBLS161,19,M19,alias; no biochemical interpretation
+MTBLS161,20,M20,alias; no biochemical interpretation
+MTBLS161,21,M21,alias; no biochemical interpretation
+MTBLS161,22,M22,alias; no biochemical interpretation
+MTBLS161,23,M23,alias; no biochemical interpretation
+MTBLS161,24,M24,alias; no biochemical interpretation
+MTBLS161,25,M25,alias; no biochemical interpretation
+MTBLS161,26,M26,alias; no biochemical interpretation
+MTBLS161,27,M27,alias; no biochemical interpretation
+MTBLS161,28,M28,alias; no biochemical interpretation
+MTBLS161,29,M29,alias; no biochemical interpretation
+MTBLS404,1,M1,alias; no biochemical interpretation
+MTBLS404,2,M2,alias; no biochemical interpretation
+MTBLS404,3,M3,alias; no biochemical interpretation
+MTBLS404,4,M4,alias; no biochemical interpretation
+MTBLS404,5,M5,alias; no biochemical interpretation
+MTBLS404,6,M6,alias; no biochemical interpretation
+MTBLS404,7,M7,alias; no biochemical interpretation
+MTBLS404,8,M8,alias; no biochemical interpretation
+MTBLS404,9,M9,alias; no biochemical interpretation
+MTBLS404,10,M10,alias; no biochemical interpretation
+MTBLS404,11,M11,alias; no biochemical interpretation
+MTBLS404,12,M12,alias; no biochemical interpretation
+MTBLS404,13,M13,alias; no biochemical interpretation
+MTBLS404,14,M14,alias; no biochemical interpretation
+MTBLS404,15,M15,alias; no biochemical interpretation
+MTBLS404,16,M16,alias; no biochemical interpretation
+MTBLS404,17,M17,alias; no biochemical interpretation
+MTBLS404,18,M18,alias; no biochemical interpretation
+MTBLS404,19,M19,alias; no biochemical interpretation
+MTBLS404,20,M20,alias; no biochemical interpretation
+MTBLS404,21,M21,alias; no biochemical interpretation
+MTBLS404,22,M22,alias; no biochemical interpretation
+MTBLS404,23,M23,alias; no biochemical interpretation
+MTBLS404,24,M24,alias; no biochemical interpretation
+MTBLS404,25,M25,alias; no biochemical interpretation
+MTBLS404,26,M26,alias; no biochemical interpretation
+MTBLS404,27,M27,alias; no biochemical interpretation
+MTBLS404,28,M28,alias; no biochemical interpretation
+MTBLS404,29,M29,alias; no biochemical interpretation
+MTBLS404,30,M30,alias; no biochemical interpretation
+MTBLS404,31,M31,alias; no biochemical interpretation
+MTBLS404,32,M32,alias; no biochemical interpretation
+MTBLS404,33,M33,alias; no biochemical interpretation
+MTBLS404,34,M34,alias; no biochemical interpretation
+MTBLS404,35,M35,alias; no biochemical interpretation
+MTBLS404,36,M36,alias; no biochemical interpretation
+MTBLS404,37,M37,alias; no biochemical interpretation
+MTBLS404,38,M38,alias; no biochemical interpretation
+MTBLS404,39,M39,alias; no biochemical interpretation
+MTBLS404,40,M40,alias; no biochemical interpretation
+MTBLS404,41,M41,alias; no biochemical interpretation
+MTBLS404,42,M42,alias; no biochemical interpretation
+MTBLS404,43,M43,alias; no biochemical interpretation
+MTBLS404,44,M44,alias; no biochemical interpretation
+MTBLS404,45,M45,alias; no biochemical interpretation
+MTBLS404,46,M46,alias; no biochemical interpretation
+MTBLS404,47,M47,alias; no biochemical interpretation
+MTBLS404,48,M48,alias; no biochemical interpretation
+MTBLS404,49,M49,alias; no biochemical interpretation
+MTBLS404,50,M50,alias; no biochemical interpretation
+MTBLS404,51,M51,alias; no biochemical interpretation
+MTBLS404,52,M52,alias; no biochemical interpretation
+MTBLS404,53,M53,alias; no biochemical interpretation
+MTBLS404,54,M54,alias; no biochemical interpretation
+MTBLS404,55,M55,alias; no biochemical interpretation
+MTBLS404,56,M56,alias; no biochemical interpretation
+MTBLS404,57,M57,alias; no biochemical interpretation
+MTBLS404,58,M58,alias; no biochemical interpretation
+MTBLS404,59,M59,alias; no biochemical interpretation
+MTBLS404,60,M60,alias; no biochemical interpretation
+MTBLS404,61,M61,alias; no biochemical interpretation
+MTBLS404,62,M62,alias; no biochemical interpretation
+MTBLS404,63,M63,alias; no biochemical interpretation
+MTBLS404,64,M64,alias; no biochemical interpretation
+MTBLS404,65,M65,alias; no biochemical interpretation
+MTBLS404,66,M66,alias; no biochemical interpretation
+MTBLS404,67,M67,alias; no biochemical interpretation
+MTBLS404,68,M68,alias; no biochemical interpretation
+MTBLS404,69,M69,alias; no biochemical interpretation
+MTBLS404,70,M70,alias; no biochemical interpretation
+MTBLS404,71,M71,alias; no biochemical interpretation
+MTBLS404,72,M72,alias; no biochemical interpretation
+MTBLS404,73,M73,alias; no biochemical interpretation
+MTBLS404,74,M74,alias; no biochemical interpretation
+MTBLS404,75,M75,alias; no biochemical interpretation
+MTBLS404,76,M76,alias; no biochemical interpretation
+MTBLS404,77,M77,alias; no biochemical interpretation
+MTBLS404,78,M78,alias; no biochemical interpretation
+MTBLS404,79,M79,alias; no biochemical interpretation
+MTBLS404,80,M80,alias; no biochemical interpretation
+MTBLS404,81,M81,alias; no biochemical interpretation
+MTBLS404,82,M82,alias; no biochemical interpretation
+MTBLS404,83,M83,alias; no biochemical interpretation
+MTBLS404,84,M84,alias; no biochemical interpretation
+MTBLS404,85,M85,alias; no biochemical interpretation
+MTBLS404,86,M86,alias; no biochemical interpretation
+MTBLS404,87,M87,alias; no biochemical interpretation
+MTBLS404,88,M88,alias; no biochemical interpretation
+MTBLS404,89,M89,alias; no biochemical interpretation
+MTBLS404,90,M90,alias; no biochemical interpretation
+MTBLS404,91,M91,alias; no biochemical interpretation
+MTBLS404,92,M92,alias; no biochemical interpretation
+MTBLS404,93,M93,alias; no biochemical interpretation
+MTBLS404,94,M94,alias; no biochemical interpretation
+MTBLS404,95,M95,alias; no biochemical interpretation
+MTBLS404,96,M96,alias; no biochemical interpretation
+MTBLS404,97,M97,alias; no biochemical interpretation
+MTBLS404,98,M98,alias; no biochemical interpretation
+MTBLS404,99,M99,alias; no biochemical interpretation
+MTBLS404,100,M100,alias; no biochemical interpretation
+MTBLS404,101,M101,alias; no biochemical interpretation
+MTBLS404,102,M102,alias; no biochemical interpretation
+MTBLS404,103,M103,alias; no biochemical interpretation
+MTBLS404,104,M104,alias; no biochemical interpretation
+MTBLS404,105,M105,alias; no biochemical interpretation
+MTBLS404,106,M106,alias; no biochemical interpretation
+MTBLS404,107,M107,alias; no biochemical interpretation
+MTBLS404,108,M108,alias; no biochemical interpretation
+MTBLS404,109,M109,alias; no biochemical interpretation
+MTBLS404,110,M110,alias; no biochemical interpretation
+MTBLS404,111,M111,alias; no biochemical interpretation
+MTBLS404,112,M112,alias; no biochemical interpretation
+MTBLS404,113,M113,alias; no biochemical interpretation
+MTBLS404,114,M114,alias; no biochemical interpretation
+MTBLS404,115,M115,alias; no biochemical interpretation
+MTBLS404,116,M116,alias; no biochemical interpretation
+MTBLS404,117,M117,alias; no biochemical interpretation
+MTBLS404,118,M118,alias; no biochemical interpretation
+MTBLS404,119,M119,alias; no biochemical interpretation
+MTBLS404,120,M120,alias; no biochemical interpretation
+ST000688,1,CL(66:1),source table name; not independent chemical verification
+ST000688,2,CL(74:3),source table name; not independent chemical verification
+ST000688,3,CL(76:5),source table name; not independent chemical verification
+ST000688,4,CL(78:5),source table name; not independent chemical verification
+ST000688,5,LysoPE(16:0),source table name; not independent chemical verification
+ST000688,6,LysoPE(17:0),source table name; not independent chemical verification
+ST000688,7,LysoPE(18:1),source table name; not independent chemical verification
+ST000688,8,LysoPE(20:1),source table name; not independent chemical verification
+ST000688,9,LysoPE(20:2),source table name; not independent chemical verification
+ST000688,10,LysoPE(20:3),source table name; not independent chemical verification
+ST000688,11,LysoPE(22:4),source table name; not independent chemical verification
+ST000688,12,LysoPE(22:5),source table name; not independent chemical verification
+ST000688,13,LysoPE(22:6),source table name; not independent chemical verification
+ST000688,14,N-(15Z-tetracosenoyl)-sphing-4-enine,source table name; not independent chemical verification
+ST000688,15,N-(docosanoyl)-sphing-4-enine,source table name; not independent chemical verification
+ST000688,16,N-(eicosanoyl)-sphing-4-enine,source table name; not independent chemical verification
+ST000688,17,N-(hexadecanoyl)-sphing-4-enine,source table name; not independent chemical verification
+ST000688,18,N-(octadecanoyl)-sphing-4-enine,source table name; not independent chemical verification
+ST000688,19,N-(octadecanoyl)-sphinganine,source table name; not independent chemical verification
+ST000688,20,N-(tetracosanoyl)-sphing-4-enine,source table name; not independent chemical verification
+ST000688,21,PA(34:1),source table name; not independent chemical verification
+ST000688,22,PA(34:2),source table name; not independent chemical verification
+ST000688,23,PA(34:3),source table name; not independent chemical verification
+ST000688,24,PA(36:1),source table name; not independent chemical verification
+ST000688,25,PA(36:3),source table name; not independent chemical verification
+ST000688,26,PA(36:4),source table name; not independent chemical verification
+ST000688,27,PA(36:5),source table name; not independent chemical verification
+ST000688,28,PA(38:5),source table name; not independent chemical verification
+ST000688,29,PA(38:6),source table name; not independent chemical verification
+ST000688,30,PA(40:7),source table name; not independent chemical verification
+ST000688,31,PC(26:0),source table name; not independent chemical verification
+ST000688,32,PC(30:0),source table name; not independent chemical verification
+ST000688,33,PC(31:0),source table name; not independent chemical verification
+ST000688,34,PC(32:0),source table name; not independent chemical verification
+ST000688,35,PC(32:1),source table name; not independent chemical verification
+ST000688,36,PC(32:2),source table name; not independent chemical verification
+ST000688,37,PC(33:1),source table name; not independent chemical verification
+ST000688,38,PC(33:2),source table name; not independent chemical verification
+ST000688,39,PC(34:1),source table name; not independent chemical verification
+ST000688,40,PC(34:2),source table name; not independent chemical verification
+ST000688,41,PC(34:3),source table name; not independent chemical verification
+ST000688,42,PC(35:1),source table name; not independent chemical verification
+ST000688,43,PC(35:2),source table name; not independent chemical verification
+ST000688,44,PC(35:4),source table name; not independent chemical verification
+ST000688,45,PC(36:1),source table name; not independent chemical verification
+ST000688,46,PC(36:2),source table name; not independent chemical verification
+ST000688,47,PC(36:3),source table name; not independent chemical verification
+ST000688,48,PC(36:5),source table name; not independent chemical verification
+ST000688,49,PC(36:6),source table name; not independent chemical verification
+ST000688,50,PC(37:2),source table name; not independent chemical verification
+ST000688,51,PC(37:4),source table name; not independent chemical verification
+ST000688,52,PC(37:6),source table name; not independent chemical verification
+ST000688,53,PC(38:2),source table name; not independent chemical verification
+ST000688,54,PC(38:3),source table name; not independent chemical verification
+ST000688,55,PC(38:5),source table name; not independent chemical verification
+ST000688,56,PC(38:6),source table name; not independent chemical verification
+ST000688,57,PC(38:7),source table name; not independent chemical verification
+ST000688,58,PC(39:6),source table name; not independent chemical verification
+ST000688,59,PC(40:3),source table name; not independent chemical verification
+ST000688,60,PC(40:4),source table name; not independent chemical verification
+ST000688,61,PC(40:5),source table name; not independent chemical verification
+ST000688,62,PC(40:6),source table name; not independent chemical verification
+ST000688,63,PC(42:10),source table name; not independent chemical verification
+ST000688,64,PE(30:0),source table name; not independent chemical verification
+ST000688,65,PE(32:0),source table name; not independent chemical verification
+ST000688,66,PE(32:1),source table name; not independent chemical verification
+ST000688,67,PE(33:0),source table name; not independent chemical verification
+ST000688,68,PE(33:2),source table name; not independent chemical verification
+ST000688,69,PE(34:1),source table name; not independent chemical verification
+ST000688,70,PE(34:2),source table name; not independent chemical verification
+ST000688,71,PE(34:3),source table name; not independent chemical verification
+ST000688,72,PE(34:4),source table name; not independent chemical verification
+ST000688,73,PE(35:0),source table name; not independent chemical verification
+ST000688,74,PE(35:1),source table name; not independent chemical verification
+ST000688,75,PE(35:2),source table name; not independent chemical verification
+ST000688,76,PE(35:4),source table name; not independent chemical verification
+ST000688,77,PE(36:0),source table name; not independent chemical verification
+ST000688,78,PE(36:1),source table name; not independent chemical verification
+ST000688,79,PE(36:2),source table name; not independent chemical verification
+ST000688,80,PE(36:3),source table name; not independent chemical verification
+ST000688,81,PE(36:5),source table name; not independent chemical verification
+ST000688,82,PE(37:4),source table name; not independent chemical verification
+ST000688,83,PE(38:1),source table name; not independent chemical verification
+ST000688,84,PE(38:2),source table name; not independent chemical verification
+ST000688,85,PE(38:3),source table name; not independent chemical verification
+ST000688,86,PE(38:4),source table name; not independent chemical verification
+ST000688,87,PE(38:5),source table name; not independent chemical verification
+ST000688,88,PE(38:7),source table name; not independent chemical verification
+ST000688,89,PE(40:2),source table name; not independent chemical verification
+ST000688,90,PE(40:4),source table name; not independent chemical verification
+ST000688,91,PE(40:6),source table name; not independent chemical verification
+ST000688,92,PE(40:7),source table name; not independent chemical verification
+ST000688,93,PE(40:8),source table name; not independent chemical verification
+ST000688,94,PG(33:0),source table name; not independent chemical verification
+ST000688,95,PG(34:1),source table name; not independent chemical verification
+ST000688,96,PG(34:2),source table name; not independent chemical verification
+ST000688,97,PG(35:0),source table name; not independent chemical verification
+ST000688,98,PG(36:0),source table name; not independent chemical verification
+ST000688,99,PG(36:1),source table name; not independent chemical verification
+ST000688,100,PG(36:2),source table name; not independent chemical verification
+ST000688,101,PG(36:3),source table name; not independent chemical verification
+ST000688,102,PG(38:4),source table name; not independent chemical verification
+ST000688,103,PI(34:1),source table name; not independent chemical verification
+ST000688,104,PI(34:2),source table name; not independent chemical verification
+ST000688,105,PI(35:1),source table name; not independent chemical verification
+ST000688,106,PI(35:2),source table name; not independent chemical verification
+ST000688,107,PI(36:1),source table name; not independent chemical verification
+ST000688,108,PI(36:2),source table name; not independent chemical verification
+ST000688,109,PI(36:3),source table name; not independent chemical verification
+ST000688,110,PI(36:4),source table name; not independent chemical verification
+ST000688,111,PI(38:3),source table name; not independent chemical verification
+ST000688,112,PI(38:4),source table name; not independent chemical verification
+ST000688,113,PI(38:5),source table name; not independent chemical verification
+ST000688,114,PI(38:6),source table name; not independent chemical verification
+ST000688,115,PI(40:4),source table name; not independent chemical verification
+ST000688,116,PI(40:5),source table name; not independent chemical verification
+ST000688,117,PI(40:6),source table name; not independent chemical verification
+ST000688,118,PS(38:4),source table name; not independent chemical verification
+ST000688,119,PS(40:6),source table name; not independent chemical verification
+human_cachexia,1,"1,6-Anhydro-beta-D-glucose",source table name; not independent chemical verification
+human_cachexia,2,1-Methylnicotinamide,source table name; not independent chemical verification
+human_cachexia,3,2-Aminobutyrate,source table name; not independent chemical verification
+human_cachexia,4,2-Hydroxyisobutyrate,source table name; not independent chemical verification
+human_cachexia,5,2-Oxoglutarate,source table name; not independent chemical verification
+human_cachexia,6,3-Aminoisobutyrate,source table name; not independent chemical verification
+human_cachexia,7,3-Hydroxybutyrate,source table name; not independent chemical verification
+human_cachexia,8,3-Hydroxyisovalerate,source table name; not independent chemical verification
+human_cachexia,9,3-Indoxylsulfate,source table name; not independent chemical verification
+human_cachexia,10,4-Hydroxyphenylacetate,source table name; not independent chemical verification
+human_cachexia,11,Acetate,source table name; not independent chemical verification
+human_cachexia,12,Acetone,source table name; not independent chemical verification
+human_cachexia,13,Adipate,source table name; not independent chemical verification
+human_cachexia,14,Alanine,source table name; not independent chemical verification
+human_cachexia,15,Asparagine,source table name; not independent chemical verification
+human_cachexia,16,Betaine,source table name; not independent chemical verification
+human_cachexia,17,Carnitine,source table name; not independent chemical verification
+human_cachexia,18,Citrate,source table name; not independent chemical verification
+human_cachexia,19,Creatine,source table name; not independent chemical verification
+human_cachexia,20,Creatinine,source table name; not independent chemical verification
+human_cachexia,21,Dimethylamine,source table name; not independent chemical verification
+human_cachexia,22,Ethanolamine,source table name; not independent chemical verification
+human_cachexia,23,Formate,source table name; not independent chemical verification
+human_cachexia,24,Fucose,source table name; not independent chemical verification
+human_cachexia,25,Fumarate,source table name; not independent chemical verification
+human_cachexia,26,Glucose,source table name; not independent chemical verification
+human_cachexia,27,Glutamine,source table name; not independent chemical verification
+human_cachexia,28,Glycine,source table name; not independent chemical verification
+human_cachexia,29,Glycolate,source table name; not independent chemical verification
+human_cachexia,30,Guanidoacetate,source table name; not independent chemical verification
+human_cachexia,31,Hippurate,source table name; not independent chemical verification
+human_cachexia,32,Histidine,source table name; not independent chemical verification
+human_cachexia,33,Hypoxanthine,source table name; not independent chemical verification
+human_cachexia,34,Isoleucine,source table name; not independent chemical verification
+human_cachexia,35,Lactate,source table name; not independent chemical verification
+human_cachexia,36,Leucine,source table name; not independent chemical verification
+human_cachexia,37,Lysine,source table name; not independent chemical verification
+human_cachexia,38,Methylamine,source table name; not independent chemical verification
+human_cachexia,39,Methylguanidine,source table name; not independent chemical verification
+human_cachexia,40,"N,N-Dimethylglycine",source table name; not independent chemical verification
+human_cachexia,41,O-Acetylcarnitine,source table name; not independent chemical verification
+human_cachexia,42,Pantothenate,source table name; not independent chemical verification
+human_cachexia,43,Pyroglutamate,source table name; not independent chemical verification
+human_cachexia,44,Pyruvate,source table name; not independent chemical verification
+human_cachexia,45,Quinolinate,source table name; not independent chemical verification
+human_cachexia,46,Serine,source table name; not independent chemical verification
+human_cachexia,47,Succinate,source table name; not independent chemical verification
+human_cachexia,48,Sucrose,source table name; not independent chemical verification
+human_cachexia,49,Tartrate,source table name; not independent chemical verification
+human_cachexia,50,Taurine,source table name; not independent chemical verification
+human_cachexia,51,Threonine,source table name; not independent chemical verification
+human_cachexia,52,Trigonelline,source table name; not independent chemical verification
+human_cachexia,53,Trimethylamine N-oxide,source table name; not independent chemical verification
+human_cachexia,54,Tryptophan,source table name; not independent chemical verification
+human_cachexia,55,Tyrosine,source table name; not independent chemical verification
+human_cachexia,56,Uracil,source table name; not independent chemical verification
+human_cachexia,57,Valine,source table name; not independent chemical verification
+human_cachexia,58,Xylose,source table name; not independent chemical verification
+human_cachexia,59,cis-Aconitate,source table name; not independent chemical verification
+human_cachexia,60,myo-Inositol,source table name; not independent chemical verification
+human_cachexia,61,trans-Aconitate,source table name; not independent chemical verification
+human_cachexia,62,pi-Methylhistidine,source table name; not independent chemical verification
+human_cachexia,63,tau-Methylhistidine,source table name; not independent chemical verification
+plasma_nmr,1,2-Hydroxybutyrate,source table name; not independent chemical verification
+plasma_nmr,2,3-Hydroxybutyrate,source table name; not independent chemical verification
+plasma_nmr,3,3-Hydroxyisovalerate,source table name; not independent chemical verification
+plasma_nmr,4,Acetamide,source table name; not independent chemical verification
+plasma_nmr,5,Acetate,source table name; not independent chemical verification
+plasma_nmr,6,Acetoacetate,source table name; not independent chemical verification
+plasma_nmr,7,Acetone,source table name; not independent chemical verification
+plasma_nmr,8,Alanine,source table name; not independent chemical verification
+plasma_nmr,9,Arginine,source table name; not independent chemical verification
+plasma_nmr,10,Asparagine,source table name; not independent chemical verification
+plasma_nmr,11,Betaine,source table name; not independent chemical verification
+plasma_nmr,12,Carnitine,source table name; not independent chemical verification
+plasma_nmr,13,Choline,source table name; not independent chemical verification
+plasma_nmr,14,Citrate,source table name; not independent chemical verification
+plasma_nmr,15,Creatine,source table name; not independent chemical verification
+plasma_nmr,16,Creatinine,source table name; not independent chemical verification
+plasma_nmr,17,Dimethylamine,source table name; not independent chemical verification
+plasma_nmr,18,Ethanol,source table name; not independent chemical verification
+plasma_nmr,19,Formate,source table name; not independent chemical verification
+plasma_nmr,20,Glucose,source table name; not independent chemical verification
+plasma_nmr,21,Glutamine,source table name; not independent chemical verification
+plasma_nmr,22,Glycerol,source table name; not independent chemical verification
+plasma_nmr,23,Glycine,source table name; not independent chemical verification
+plasma_nmr,24,Isobutyrate,source table name; not independent chemical verification
+plasma_nmr,25,Isoleucine,source table name; not independent chemical verification
+plasma_nmr,26,Isopropanol,source table name; not independent chemical verification
+plasma_nmr,27,Lactate,source table name; not independent chemical verification
+plasma_nmr,28,Leucine,source table name; not independent chemical verification
+plasma_nmr,29,Malonate,source table name; not independent chemical verification
+plasma_nmr,30,Methionine,source table name; not independent chemical verification
+plasma_nmr,31,Ornithine,source table name; not independent chemical verification
+plasma_nmr,32,Phenylalanine,source table name; not independent chemical verification
+plasma_nmr,33,Proline,source table name; not independent chemical verification
+plasma_nmr,34,Propylene glycol,source table name; not independent chemical verification
+plasma_nmr,35,Pyruvate,source table name; not independent chemical verification
+plasma_nmr,36,Serine,source table name; not independent chemical verification
+plasma_nmr,37,Succinate,source table name; not independent chemical verification
+plasma_nmr,38,Threonine,source table name; not independent chemical verification
+plasma_nmr,39,Trimethylamine,source table name; not independent chemical verification
+plasma_nmr,40,Tyrosine,source table name; not independent chemical verification
+plasma_nmr,41,Valine,source table name; not independent chemical verification

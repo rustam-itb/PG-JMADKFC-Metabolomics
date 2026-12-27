@@ -1,0 +1,216 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "python_executable": "/opt/pyvenv/bin/python",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "libc": [
+    "glibc",
+    "2.41"
+  ],
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "threadpoolctl": "3.6.0",
+  "torch_cpu_capability": "AVX2",
+  "torch_threads": 1,
+  "torch_interop_threads": 1,
+  "deterministic": true,
+  "mkldnn_enabled": true,
+  "default_dtype": "torch.float32",
+  "env": {
+    "PYTHONHASHSEED": "0",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "MKL_DYNAMIC": "FALSE",
+    "OMP_DYNAMIC": "FALSE",
+    "MKL_CBWR": "AVX2",
+    "OPENBLAS_CORETYPE": "Haswell",
+    "ATEN_CPU_CAPABILITY": "avx2",
+    "CUDA_VISIBLE_DEVICES": ""
+  },
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/torch/lib/libgomp.so.1",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    }
+  ],
+  "torch_config": "PyTorch built with:\n  - GCC 13.3\n  - C++ Version: 201703\n  - Intel(R) oneAPI Math Kernel Library Version 2024.2-Product Build 20240605 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.7.1 (Git Hash 8d263e693366ef8db40acc569cc7d8edf644556d)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX2\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=449b1768410104d3ed79d3bcfe4ba1d65c7f22c0, CXX_COMPILER=/opt/rh/gcc-toolset-13/root/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_FBGEMM -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=old-style-cast -faligned-new -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-dangling-reference -Wno-error=dangling-reference -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.10.0, USE_CUDA=0, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+  "numpy_config": {
+    "Compilers": {
+      "c": {
+        "name": "gcc",
+        "linker": "ld.bfd",
+        "version": "14.2.1",
+        "commands": "cc"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.2.1",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "gcc",
+        "linker": "ld.bfd",
+        "version": "14.2.1",
+        "commands": "c++"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "linux"
+      },
+      "build": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "linux"
+      }
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "scipy-openblas",
+        "found": true,
+        "version": "0.3.30",
+        "detection method": "pkgconfig",
+        "include directory": "/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/include",
+        "lib directory": "/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/lib",
+        "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+        "pc file directory": "/project/.openblas"
+      },
+      "lapack": {
+        "name": "scipy-openblas",
+        "found": true,
+        "version": "0.3.30",
+        "detection method": "pkgconfig",
+        "include directory": "/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/include",
+        "lib directory": "/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/lib",
+        "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+        "pc file directory": "/project/.openblas"
+      }
+    },
+    "Python Information": {
+      "path": "/tmp/build-env-w_be3r90/bin/python",
+      "version": "3.13"
+    },
+    "SIMD Extensions": {
+      "baseline": [
+        "SSE",
+        "SSE2",
+        "SSE3"
+      ],
+      "found": [
+        "SSSE3",
+        "SSE41",
+        "POPCNT",
+        "SSE42",
+        "AVX",
+        "F16C",
+        "FMA3",
+        "AVX2",
+        "AVX512F",
+        "AVX512CD",
+        "AVX512_SKX",
+        "AVX512_CLX",
+        "AVX512_CNL",
+        "AVX512_ICL"
+      ],
+      "not found": [
+        "AVX512_KNL",
+        "AVX512_KNM",
+        "AVX512_SPR"
+      ]
+    }
+  },
+  "cpuinfo": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  5\nOn-line CPU(s) list:                     0-4\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 9V74 80-Core Processor\nCPU family:                              25\nModel:                                   17\nThread(s) per core:                      1\nCore(s) per socket:                      5\nSocket(s):                               1\nStepping:                                1\nBogoMIPS:                                5192.29\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext cpuid_fault vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               96 KiB (3 instances)\nL1i cache:                               96 KiB (3 instances)\nL2 cache:                                3 MiB (3 instances)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-4\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable\nVulnerability Spec store bypass:         Vulnerable\nVulnerability Spectre v1:                Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers\nVulnerability Spectre v2:                Vulnerable; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+  "cpu_max": "400000 100000",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "binaries": {
+    "/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_multiarray_umath.cpython-313-x86_64-linux-gnu.so": "36aaa2e181f47ba7a7a9ea9dd37f293e99cf289286f86250da3710e5b1430745",
+    "/opt/pyvenv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so": "ee2039cf13a45e1e89f04d0cea9585657d93ffaa425594e1935161013fdf4e12",
+    "/opt/pyvenv/lib/python3.13/site-packages/torch/lib/libtorch_python.so": "17056f69a238828b78999b1a6c31967345d2aef0ae8f33623a5393ea84948cb3",
+    "/opt/pyvenv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so": "8fb864c29cac4b25f6e2c139491ea96f2724dde42d51394f84e9c4a622e34790",
+    "/opt/pyvenv/bin/python": "17b78e0a93175e86f9ac03141924fd7a7f0c0c52e66b34bfa0de20ffef989df1",
+    "/opt/pyvenv/lib/python3.13/site-packages/torch/lib/libgomp.so.1": "78511033caddec6ccae8f4d62b94d56135f377c4cee33120e6d7df2ef499f69f",
+    "/opt/pyvenv/lib/python3.13/site-packages/scipy/linalg/_fblas.cpython-313-x86_64-linux-gnu.so": "b4da75ccd387439e00edbb271e1b985798729e7e0b2455eb315a70112fc10ec4",
+    "/opt/pyvenv/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0": "a43904e4fa297301d4640dc1bb3c8a3480b406f99e498eba9b1914b68aab604a",
+    "/opt/pyvenv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so": "6becf15db5245997dff7ece407a018db17495fa5fc93ae636aef1392160cbb45"
+  },
+  "pip_freeze": "absl-py==2.4.0\naffine==2.4.0\naiofiles==24.1.0\naiohappyeyeballs==2.6.2\naiohttp==3.13.3\naiosignal==1.4.0\nalembic==1.18.4\nannotated-doc==0.0.4\nannotated-types @ file:///opt/artifact-tool-wheelhouse/annotated_types-0.8.0-py3-none-any.whl#sha256=f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0\nantlr4-python3-runtime==4.9.3\nanyio==4.13.0\nanytree==2.13.0\nargon2-cffi==25.1.0\nargon2-cffi-bindings==25.1.0\narrow==1.4.0\nartifact_tool_v2 @ file:///opt/artifact-tool-wheelhouse/artifact_tool_v2-2.8.66-py3-none-any.whl#sha256=8cb5329e28e1872dc44f1bae4f878ce0e155b86b218b7578aa40513ef902cb08\narviz==1.1.0\narviz-base==1.1.0\narviz-plots==1.1.0\narviz-stats==1.1.0\nasn1crypto==1.5.1\nasteroid-filterbanks==0.4.0\nasttokens==3.0.1\nasync-lru==2.3.0\nattrs==26.1.0\naudioop-lts==0.2.2\naudioread==3.1.0\nbabel==2.18.0\nbasemap==2.0.0\nbasemap_data==2.0.0\nbeautifulsoup4==4.14.3\nbiopython==1.86\nbleach==4.1.0\nblis==1.3.3\nblosc2==4.3.3\nbokeh==3.8.2\nboto3==1.43.18\nbotocore==1.43.18\nbranca==0.8.2\nbrotli==1.2.0\nbytecode==0.17.0\ncaas_jupyter_tools @ file:///openai/lib/caas_jupyter_tools\ncachetools==7.1.4\ncadquery==2.8.0\ncadquery-ocp==7.9.3.1.1\ncadquery-ocp-proxy==7.9.3.1.1\ncairocffi==1.7.1\nCairoSVG==2.8.2\ncamelot-py==1.0.9\ncasadi==3.7.2\ncatalogue==2.0.10\ncatboost==1.2.8\ncattrs==26.1.0\ncertifi==2026.5.20\ncffi==2.0.0\nchardet==5.2.0\ncharset-normalizer==3.4.7\nclick==8.1.8\nclick-plugins==1.1.1.2\ncligj==0.7.2\ncloudpathlib==0.24.0\ncloudpickle==3.1.2\ncmudict==1.1.3\ncolorlog==6.10.1\ncomm==0.2.3\nconfection==0.1.5\ncons==0.4.7\ncontourpy==1.3.3\ncountryinfo==0.1.2\ncoverage==7.13.3\ncryptography==46.0.4\ncssselect2==0.9.0\ncycler==0.12.1\ncymem==2.0.13\nCython==3.2.4\ndatabricks-sql-connector==4.2.4\ndatadog==0.52.1\nddtrace==4.4.0\ndebugpy==1.8.20\ndecorator==5.3.1\ndefusedxml==0.7.1\ndemucs==4.0.1\nDeprecated==1.3.1\ndetect-installer==0.1.0\ndlib-bin==20.0.0\ndnspython==2.8.0\ndocopt==0.6.2\ndocx2txt==0.9\ndora_search==0.1.12\neinops==0.8.2\nemail-validator==2.3.0\nenvier==0.6.1\net_xmlfile==2.0.0\netuples==0.3.10\nexchange_calendars==4.13.1\nexecuting==2.2.1\nezdxf==1.4.4\nFaker==40.1.2\nfastapi==0.128.2\nfastapi-cli==0.0.24\nfastapi-cloud-cli==0.18.0\nfastar==0.11.0\nfastjsonschema==2.21.2\nffmpeg-python==0.2.0\nffmpy==1.0.0\nfilelock==3.29.0\nfiona==1.10.1\nfolium==0.20.0\nfonttools==4.63.0\nformulas==1.3.3\nfpdf2==2.8.5\nfqdn==1.5.1\nfreetype-py==2.5.1\nfrozenlist==1.8.0\nfsspec==2026.4.0\nfuture==1.0.0\nfuzzywuzzy==0.18.0\ngemmi==0.7.4\ngensim==4.4.0\ngeographiclib==2.1\ngeopandas==1.1.2\ngeopy==2.4.1\ngoogleapis-common-protos==1.75.0\ngradio==6.5.1\ngradio_client==2.0.3\ngraphviz==0.21\ngreenlet==3.5.1\nGridDataFormats==1.2.0\ngroovy==0.1.2\ngrpcio==1.80.0\ngTTS==2.5.4\nh11==0.16.0\nh2==4.3.0\nh5py==3.15.1\nhf-xet==1.5.0\nhpack==4.1.0\nhttpcore==1.0.9\nhttptools==0.8.0\nhttpx==0.28.1\nhuggingface_hub==1.16.1\nHypercorn==0.18.0\nhyperframe==6.1.0\nHyperPyYAML==1.2.3\nidna==3.17\nImageIO==2.37.3\nimageio-ffmpeg==0.6.0\nimbalanced-learn==0.14.1\nimgkit==1.2.3\nimportlib_metadata==9.0.0\nimportlib_resources==7.1.0\niniconfig==2.3.0\nipykernel==7.2.0\nipython==9.14.0\nipython-genutils==0.2.0\nipython_pygments_lexers==1.1.1\nisoduration==20.11.0\nitsdangerous==2.2.0\njax==0.9.0.1\njaxlib==0.9.0.1\njedi==0.20.0\nJinja2==3.1.6\njmespath==1.1.0\njoblib==1.5.3\njson5==0.14.0\njsonpointer==3.1.1\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\njulius==0.2.7\njupyter-events==0.12.1\njupyter-lsp==2.3.1\njupyter_client==8.8.0\njupyter_core==5.9.1\njupyter_server==2.17.0\njupyter_server_terminals==0.5.4\njupyterlab==4.5.3\njupyterlab_pygments==0.3.0\njupyterlab_server==2.28.0\nkeras==3.13.2\nkerykeion==5.7.1\nkiwisolver==1.5.0\nkorean-lunar-calendar==0.3.1\nlameenc==1.8.2\nlark==1.3.1\nlazy-loader==0.5\nlibrosa==0.11.0\nlightgbm==4.6.0\nlightning==2.6.5\nlightning-utilities==0.15.3\nllvmlite==0.47.0\nlogical-unification==0.4.7\nloguru==0.7.3\nlxml==6.1.1\nlz4==4.4.5\nMako==1.3.12\nmarkdown-it-py==4.2.0\nmarkdownify==1.2.2\nMarkupSafe==3.0.3\nmatplotlib==3.10.8\nmatplotlib-inline==0.2.2\nmatplotlib-venn==1.1.2\nmda-xdrlib==0.2.0\nMDAnalysis==2.10.0\nmdtraj==1.11.1.post1\nmdurl==0.1.2\nmido==1.3.3\nminiKanren==1.0.5\nmir_eval==0.8.2\nmistune==3.2.1\nmizani==0.14.4\nml_dtypes==0.5.4\nmmtf-python==1.1.3\nmne==1.11.0\nmore-itertools==11.1.0\nMouseInfo==0.1.3\nmoviepy==2.2.1\nmpmath==1.3.0\nmrcfile==1.5.4\nmsgpack==1.1.2\nmtcnn==1.0.0\nmultidict==6.7.1\nmultimethod==1.12\nmultipledispatch==1.0.0\nmurmurhash==1.0.15\nmutagen==1.47.0\nnamex==0.1.0\nnarwhals==2.21.2\nnashpy==0.0.43\nnbclassic==1.3.3\nnbclient==0.10.4\nnbconvert==7.17.1\nnbformat==5.10.4\nndindex==1.10.1\nnest-asyncio==1.6.0\nnetworkx==3.6.1\nnlopt==2.11.0\nnltk==3.9.2\nnoisereduce==2.0.1\nnotebook==7.5.3\nnotebook_shim==0.2.4\nnumba==0.65.1\nnumexpr==2.14.1\nnumpy==2.3.5\nnumpy-financial==1.0.0\nnvidia-nccl-cu12==2.30.4\noauthlib==3.3.1\nodfpy==1.4.1\nomegaconf==2.3.0\nopencv-python==4.13.0.92\nopencv-python-headless==4.13.0.92\nopenpyxl==3.1.5\nopentelemetry-api==1.42.1\nopentelemetry-exporter-otlp==1.42.1\nopentelemetry-exporter-otlp-proto-common==1.42.1\nopentelemetry-exporter-otlp-proto-grpc==1.42.1\nopentelemetry-exporter-otlp-proto-http==1.42.1\nopentelemetry-proto==1.42.1\nopentelemetry-sdk==1.42.1\nopentelemetry-semantic-conventions==0.63b1\nopenunmix==1.3.0\nopt_einsum==3.4.0\noptree==0.19.1\noptuna==4.8.0\norjson==3.11.9\npackaging==25.0\npandas==2.2.3\npandocfilters==1.5.1\nparso==0.8.7\npathspec==1.1.1\npatsy==1.0.2\npdf2image==1.17.0\npdfkit==1.0.0\npdfminer.six==20251230\npdfplumber==0.11.9\npdfrw==0.4\npedalboard==0.9.23\npexpect==4.9.0\npillow @ file:///opt/artifact-tool-wheelhouse/pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=0847a763afefb695bc912d7c131e7e0632d4edc1d8698f58ddabec8e46b8b6d3\npip==25.1.1\nplatformdirs==4.10.0\nplaywright==1.57.0\nplotly==6.5.2\nplotnine==0.15.3\npluggy==1.6.0\npmdarima==2.1.1\npooch==1.9.0\npraat-parselmouth==0.4.7\npreshed==3.0.13\npretty_midi==0.2.11\nprimePy==1.3\npriority==2.0.0\nproglog==0.1.12\nprometheus_client==0.25.0\nprompt_toolkit==3.0.52\npronouncing==0.2.0\npropcache==0.5.2\nprotobuf==6.33.6\npsutil==7.2.2\nptyprocess==0.7.0\npure_eval==0.2.3\npy-cpuinfo==9.0.0\npyannote-audio==4.0.4\npyannote-core==6.0.1\npyannote-database==6.1.1\npyannote-metrics==4.1\npyannote-pipeline==4.0.0\npyannoteai-sdk==0.4.0\nPyAutoGUI==0.9.54\npybreaker==1.4.1\npycairo==1.29.0\npycountry==24.6.1\npycparser==3.0\npydantic @ file:///opt/artifact-tool-wheelhouse/pydantic-2.13.5-py3-none-any.whl#sha256=346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73\npydantic-extra-types==2.11.1\npydantic-settings==2.14.1\npydantic_core @ file:///opt/artifact-tool-wheelhouse/pydantic_core-2.46.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=6f7b393a8b3da82f5c1fc0751e6d01ac6c55b93c18226a60bdfba4a724efafd1\npydot==4.0.1\npydub==0.25.1\npydyf==0.12.1\npyee==13.0.1\nPyGetWindow==0.0.9\nPygments==2.20.0\npygraphviz==1.14\npyhumps @ file:///opt/artifact-tool-wheelhouse/pyhumps-3.8.0-py3-none-any.whl#sha256=060e1954d9069f428232a1adda165db0b9d8dfdce1d265d36df7fbff540acfd6\nPyJWT==2.13.0\npylog==1.1\npyloudnorm==0.2.0\npyluach==2.3.0\npymc==5.27.1\nPyMsgBox==2.0.1\nPyMuPDF==1.26.7\npyogrio==0.12.1\npyOpenSSL==25.3.0\npypandoc==1.16.2\npyparsing==3.3.2\npypdf==5.9.0\npypdfium2==5.8.0\npyperclip==1.11.0\npyphen==0.17.2\npyproj==3.7.2\npyprover==0.6.2\nPyRect==0.2.0\npyroomacoustics==0.10.1\nPyScreeze==1.0.1\npyshp==2.3.1\npystoi==0.4.1\npyswisseph==2.10.3.2\npytensor==2.37.0\npytesseract==0.3.13\npytest==9.0.2\npytest-asyncio==1.3.0\npytest-cov==7.0.0\npytest-json-report==1.5.0\npytest-metadata==3.1.1\npyth3==0.7\npython-dateutil==2.9.0.post0\npython-docx==1.2.0\npython-dotenv==1.2.2\npython-json-logger==4.0.0\npython-multipart==0.0.29\npython-pptx==1.0.2\npython3-xlib==0.15\npytorch-lightning==2.6.5\npytorch-metric-learning==2.9.0\npyttsx3==2.99\npytweening==1.2.0\npytz==2026.2\npyxlsb==1.0.10\nPyYAML==6.0.3\npyzbar==0.1.9\npyzmq==27.1.0\nqrcode==8.2\nRapidFuzz==3.14.3\nrarfile==4.2\nrasterio==1.5.0\nrdflib==7.5.0\nrdkit==2025.9.4\nreferencing==0.37.0\nregex==2026.5.9\nreportlab==4.4.9\nrequests==2.32.5\nrequests-cache==1.3.2\nretrying==1.4.2\nrfc3339-validator==0.1.4\nrfc3986-validator==0.1.1\nrfc3987-syntax==1.1.0\nrich==15.0.0\nrich-toolkit==0.19.10\nrignore==0.7.6\nrlPyCairo==0.4.0\nrpds-py==2026.5.1\nruamel.yaml==0.18.17\nruamel.yaml.clib==0.2.15\nruntype==0.5.3\ns3transfer==0.18.0\nsafehttpx==0.1.7\nsafetensors==0.7.0\nschedula==1.6.15\nscikit-image==0.26.0\nscikit-learn==1.8.0\nscipy==1.17.0\nscour==0.38.2\nseaborn==0.13.2\nsemantic-version==2.10.0\nsemver==3.0.4\nSend2Trash==2.1.0\nsentencepiece==0.2.1\nsentry-sdk==2.61.0\nsetuptools==82.0.1\nshap==0.50.0\nshapely==2.1.2\nshellingham==1.5.4\nsimple-ascii-tables==1.0.1\nsix==1.17.0\nsklearn-compat==0.1.5\nslicer==0.0.8\nsmart_open==7.6.1\nsnowflake-connector-python==4.2.0\nsortedcontainers==2.4.0\nsoundfile==0.13.1\nsoupsieve==2.8.4\nsoxr==1.0.0\nspacy==3.8.11\nspacy-legacy==3.0.12\nspacy-loggers==1.0.5\nspeechbrain==1.1.0\nSQLAlchemy==2.0.50\nsrsly==2.5.3\nstack-data==0.6.3\nstandard-aifc==3.13.0\nstandard-chunk==3.13.0\nstandard-sunau==3.13.0\nstarlette==0.50.0\nstatsmodels==0.14.6\nsubmitit==1.5.4\nsvglib==1.6.0\nsvgwrite==1.4.3\nsympy==1.14.0\ntables==3.10.2\ntabula==1.0.5\ntabulate==0.10.0\ntensorboardX==2.6.5\nterminado==0.18.1\ntextblob==0.19.0\nthinc==8.3.11\nthreadpoolctl==3.6.0\nthrift==0.20.0\ntifffile==2026.5.15\ntinycss2==1.5.1\ntinyhtml5==2.1.0\ntomlkit==0.13.3\ntoolz==1.1.0\ntorch==2.10.0+cpu\ntorch-audiomentations==0.12.0\ntorch_pitch_shift==1.2.5\ntorchaudio==2.10.0+cpu\ntorchcodec==0.10.0\ntorchmetrics==1.9.0\ntorchvision==0.25.0+cpu\ntornado==6.5.6\ntqdm==4.67.3\ntraitlets==5.15.0\ntrame==3.13.2\ntrame-client==3.13.2\ntrame-common==1.2.4\ntrame-components==2.5.0\ntrame-server==3.12.5\ntrame-vtk==2.11.13\ntrame-vuetify==3.2.2\ntreetable==0.2.6\ntrimesh==4.11.1\ntyper==0.26.3\ntyper-slim==0.24.0\ntyping-inspection @ file:///opt/artifact-tool-wheelhouse/typing_inspection-0.4.4-py3-none-any.whl#sha256=65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147\ntyping_extensions @ file:///opt/artifact-tool-wheelhouse/typing_extensions-4.16.0-py3-none-any.whl#sha256=481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8\ntzdata==2026.2\nujson==5.12.1\nUnidecode==1.4.0\nuri-template==1.3.0\nurl-normalize==3.0.0\nurllib3==2.7.0\nuv==0.10.0\nuvicorn==0.48.0\nuvloop==0.22.1\nvtk==9.6.2\nwasabi==1.1.3\nwatchfiles==1.2.0\nwcwidth==0.7.0\nweasel==0.4.3\nweasyprint==68.0\nwebcolors==25.10.0\nwebencodings==0.5.1\nwebrtcvad-wheels==2.0.14\nwebsocket-client==1.9.0\nwebsockets==16.0\nwordcloud==1.9.6\nwrapt==2.2.1\nwslink==2.5.7\nwsproto==1.3.2\nxarray==2026.4.0\nxarray-einstats==0.10.0\nxgboost==3.1.3\nxlsxwriter==3.2.9\nxml-python==0.4.3\nxyzservices==2026.3.0\nyarl==1.24.2\nzipp==4.1.0\nzopfli==0.4.2\n",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "frozen_files": {
+    "configurations.json": "d58498a52170e18638d549e70b373be4035737b0ebcdc8ba44103ce3a929c18e",
+    "data/MTBLS161_prepared.npz": "1236217d9f09be31e2e4fb25e51875aac1d4b163c18d0a97e741b372fb65a865",
+    "data/MTBLS404_prepared.npz": "72dd028fe032094139d944cdee98f7b6a01a0d0a741d3aa7c8e027f16b3aa61a",
+    "data/ST000688_prepared.json": "b64def28b1c186cf617d4b501d9b1326168d2177a30120a3d636aa86497d2444",
+    "data/ST000688_prepared.npz": "3b7185709afce8cf71a279c1a94b08674214976c0ce24cc5525b54842e920197",
+    "data/human_cachexia_prepared.npz": "ebc11704f8343dffb4a9b268922ecb64eaaeca8907943cc246ce55c1d9ed1fff",
+    "data/plasma_nmr_prepared.json": "5e4c3982397869f1bfd2ca2496f282d17ac1e4e97ebcc8029c06403fdbc40e10",
+    "data/plasma_nmr_prepared.npz": "6049b1ea9c4897d55978746896c0a40ac37952e80c110155d3f53f93c098ad44",
+    "default_baselines.json": "437ea77572ab557a11ed51d3f163d19be9fa754862c1c7896fc121bf11a9f4d0",
+    "fairness_sensitivity_configs.json": "7f56af2af7913c9d16f03769da0c9236647fc1e5ea7f195aa2d52348d72c8181",
+    "locked_baselines.json": "6728c7bbde9727ec44e152835b1ac6218d7609e2d2cd2bc6df4ee1fe78d0ca00",
+    "pg_candidate_configuration.json": "6a5a2d76691de4ae607f228dcb927ee4505c3c5888ffbaafba990af75e79e8d7",
+    "run_e4v234.py": "2c35825a46b4620c49f7eeff7a50fde4478b67127956f213a02de6d331fd98ad",
+    "run_e6a.py": "ac2f392e9cb7b55c437351f90b2165035c82273a87b5a6fb37aca5b556f5c13b",
+    "run_e6b.py": "cc70a410ef7e69cc59fbfae430a6295ebfe8e9a99f261bf46f8b9b0a5bca7d35",
+    "run_e7.py": "cf6d71d2842460cee5db661d60d22898179c339bc391b29292830d682dd04167",
+    "src/JMADKFC_diagnostic_worker.py": "24eedb8f10644d3be0c1c5f1c30bed6d6d4d1f9da455b097bfed1f20b8e533c0",
+    "src/freeze_protocol.py": "0cae109c02094d061397f7b9480434c42f99de14fae2e12610b5359dd23eac3b",
+    "src/make_notebook.py": "b9cd36bd89f14bd2c72653cbf76184ccb423944492bfbe9fe09eb3c7d2dce008",
+    "src/nps_factorial.py": "e98372e3db552b647fbf05b6361467f2e9c80b3916d41311590ccdf296125ca2",
+    "src/pg_jmadkfc.py": "1f3eb7b2824967d89157be64c6b5eec428387f8762b05b5983bf528816f4b966",
+    "src/prepare_datasets.py": "3e90009e081fd340822526e55b4f41c457758459713995f73ae4649bf8c858ce",
+    "src/rgp_jmadkfc.py": "865bcfdcac17f2fc445d082247e26ef8dd019f456285dac4cff0a50b15696f3e",
+    "src/run_all.py": "83f1c92659b0d62fa123f472e6079e0f8990932e6eae453d0689bd20c8f9fe30",
+    "src/run_one.py": "3fb3121e723c510dba235650646c04967549576818172b7c192fdf257177f2cb",
+    "src/source_reimplementations.py": "69745ea9703aa7da09e55b8e242ba3e204b1f1a577e2eca8e469d77cbf2d7412",
+    "src/summarize.py": "1c8c75146ed70064ced188fa4cc1dfaef30ec8b0999869cf0665864f482e00a4"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "controls_new": 180,
+  "controls_reused_Z01": 30,
+  "new_seed_evaluations": 1600,
+  "new_seed_baseline_fits": 1500,
+  "new_seed_candidate_fits": 100,
+  "baseline_retuning": 0,
+  "matched_masks_and_sources": true,
+  "seed_blocks": 10,
+  "fixed_cohorts": 5,
+  "significant_ARI_wins": 15,
+  "seed_inference": "exact two-sided sign-flip under sign exchangeability; Holm across 15 contrasts, seed-block bootstrap CI descriptive conditional on fixed development datasets. Not independent biological validation."
+}

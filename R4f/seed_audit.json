@@ -1,0 +1,13 @@
+{
+  "csv_files_with_seed_columns": 104,
+  "proposed_seeds": [
+    100003,
+    100019,
+    100043,
+    101003,
+    101021,
+    101051
+  ],
+  "matches": [],
+  "scope": "accessible CSV files; not exhaustive of code and all archives"
+}

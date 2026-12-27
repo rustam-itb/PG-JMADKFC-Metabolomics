@@ -1,0 +1,9 @@
+cell,gate,passed
+SC,integrity,True
+SC,RMSE_vs_GI,True
+SC,RMSE_vs_AE,True
+SC,dataset_RMSE,True
+SC,observed_MSE,True
+SC,dataset_observed_MSE,True
+SC,below_floor,True
+SC,amplification,True

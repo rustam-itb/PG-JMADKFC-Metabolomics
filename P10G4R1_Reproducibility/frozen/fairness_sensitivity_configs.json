@@ -1,0 +1,132 @@
+{
+  "DEC": {
+    "config": "C01",
+    "parameters": {
+      "latent_dim": 5,
+      "learning_rate": 0.001,
+      "student_alpha": 1.0,
+      "update_interval": 10
+    },
+    "confirmed": true
+  },
+  "DFCM": {
+    "config": "C03",
+    "parameters": {
+      "latent_dim": "default",
+      "learning_rate": 0.0005,
+      "alpha": 2.0,
+      "lambda_cluster": 0.5
+    },
+    "confirmed": true
+  },
+  "FCM-KNN": {
+    "config": "C02",
+    "parameters": {
+      "alpha": 2.5,
+      "n_neighbors": 5
+    },
+    "confirmed": true
+  },
+  "FCM-MICE": {
+    "config": "C03",
+    "parameters": {
+      "alpha": 2.0,
+      "impute_iter": 5
+    },
+    "confirmed": true
+  },
+  "FCM-Mean": {
+    "config": "C02",
+    "parameters": {
+      "alpha": 2.5
+    },
+    "confirmed": true
+  },
+  "FCM-Median": {
+    "config": "C02",
+    "parameters": {
+      "alpha": 2.5
+    },
+    "confirmed": true
+  },
+  "FCM-OCS": {
+    "config": "C01",
+    "parameters": {
+      "alpha": 1.5
+    },
+    "confirmed": true
+  },
+  "FCM-PDS": {
+    "config": "C01",
+    "parameters": {
+      "alpha": 1.5
+    },
+    "confirmed": true
+  },
+  "KFCM": {
+    "config": "C01",
+    "parameters": {
+      "alpha": 1.5,
+      "sigma_factor": 1.0
+    },
+    "confirmed": true
+  },
+  "KNN+DEC": {
+    "config": "C03",
+    "parameters": {
+      "latent_dim": "default",
+      "learning_rate": 0.0005,
+      "student_alpha": 1.0,
+      "update_interval": 10,
+      "n_neighbors": 5
+    },
+    "confirmed": true
+  },
+  "KNN+DFCM": {
+    "config": "C00",
+    "parameters": {
+      "latent_dim": "default",
+      "learning_rate": 0.001,
+      "alpha": 2.0,
+      "lambda_cluster": 0.5,
+      "n_neighbors": 5
+    },
+    "confirmed": true
+  },
+  "MICE+DEC": {
+    "config": "C09",
+    "parameters": {
+      "latent_dim": "default",
+      "learning_rate": 0.001,
+      "student_alpha": 1.0,
+      "update_interval": 10,
+      "impute_iter": 5
+    },
+    "confirmed": true
+  },
+  "MICE+DFCM": {
+    "config": "C09",
+    "parameters": {
+      "latent_dim": "default",
+      "learning_rate": 0.001,
+      "alpha": 2.0,
+      "lambda_cluster": 0.5,
+      "impute_iter": 5
+    },
+    "confirmed": true
+  },
+  "VKFCM-K-LP-OCS": {
+    "config": "C01",
+    "parameters": {
+      "alpha": 1.5
+    },
+    "confirmed": true
+  },
+  "VKFCM-K-LP-PDS": {
+    "config": "C01",
+    "parameters": {
+      "alpha": 1.5
+    },
+    "confirmed": true
+  }
+}

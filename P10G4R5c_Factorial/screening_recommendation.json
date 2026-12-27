@@ -1,0 +1,17 @@
+{
+  "cell": "I1_mu1_k0.75",
+  "influence_weight": 1.0,
+  "reference_threshold_coefficient": 0.75,
+  "constraint": "variance_only",
+  "reference": "R11",
+  "selection": "predeclared G4R.2 engineering gates and tie-breaking order",
+  "confirmation_pending": true,
+  "frozen_source_sha256": {
+    "run_screen.py": "2d0da2dc9fe0241386493986a24611c27d7be9abede9afb31f26b6e4f5690dac",
+    "reference_variant.py": "5ce1f011bf24cfcb0e4e6d8762476b554ebd4fe5f4d5a33991df0e5b8ed93c62",
+    "influence_math.py": "e37a613c1e4545adc8bbf4d1bed7c0080bc2d9527c9f7a9d161db2fe1744c09a",
+    "environment_lock.json": "dbfa61920fa3641d6f7fec9a2dce57ed54602dbd7653eeffd1a6a0536940f74a",
+    "PROTOCOL_G4R3_G4R4.md": "13f89ab17d8d2d8e7b89dfa0c057ad724a4c18c84b5b88fa04903c5378ced007"
+  },
+  "config_sha256": "c3a1306314e2943ab6df18b78b261eed8765b59ea5ecc5837e76700da270ae3b"
+}

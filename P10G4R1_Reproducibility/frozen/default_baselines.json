@@ -1,0 +1,72 @@
+{
+  "FCM-Mean": {
+    "alpha": 2.0
+  },
+  "FCM-Median": {
+    "alpha": 2.0
+  },
+  "FCM-PDS": {
+    "alpha": 2.0
+  },
+  "FCM-OCS": {
+    "alpha": 2.0
+  },
+  "VKFCM-K-LP-PDS": {
+    "alpha": 2.0
+  },
+  "VKFCM-K-LP-OCS": {
+    "alpha": 2.0
+  },
+  "FCM-KNN": {
+    "alpha": 2.0,
+    "n_neighbors": 5
+  },
+  "FCM-MICE": {
+    "alpha": 2.0,
+    "impute_iter": 10
+  },
+  "KFCM": {
+    "alpha": 2.0,
+    "sigma_factor": 1.0
+  },
+  "DFCM": {
+    "latent_dim": "default",
+    "learning_rate": 0.001,
+    "alpha": 2.0,
+    "lambda_cluster": 0.5
+  },
+  "KNN+DFCM": {
+    "latent_dim": "default",
+    "learning_rate": 0.001,
+    "alpha": 2.0,
+    "lambda_cluster": 0.5,
+    "n_neighbors": 5
+  },
+  "MICE+DFCM": {
+    "latent_dim": "default",
+    "learning_rate": 0.001,
+    "alpha": 2.0,
+    "lambda_cluster": 0.5,
+    "impute_iter": 10
+  },
+  "DEC": {
+    "latent_dim": "default",
+    "learning_rate": 0.001,
+    "student_alpha": 1.0,
+    "update_interval": 10
+  },
+  "KNN+DEC": {
+    "latent_dim": "default",
+    "learning_rate": 0.001,
+    "student_alpha": 1.0,
+    "update_interval": 10,
+    "n_neighbors": 5
+  },
+  "MICE+DEC": {
+    "latent_dim": "default",
+    "learning_rate": 0.001,
+    "student_alpha": 1.0,
+    "update_interval": 10,
+    "impute_iter": 10
+  }
+}

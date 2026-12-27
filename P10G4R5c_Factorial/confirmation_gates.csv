@@ -1,0 +1,10 @@
+gate,pass,actual,threshold,rule
+fit_integrity,True,1.0,1.0,required
+reference_amplification,True,0.5857618878775948,1e-08,>
+C_reduction,True,0.0,1.3825432700310638,<=
+m_reduction,True,0.0,0.5271856990898353,<=
+RMSE_overall,True,0.827963290875018,0.8762377869332588,<=
+RMSE_by_dataset,True,0.9939676299087737,1.1,<=
+observed_MSE,True,0.12366414139409788,0.14450109872471775,<=
+floor,True,0.36765476554632187,0.4206058248477401,<=
+C_by_dataset,True,-0.03463588216770678,0.05,<=

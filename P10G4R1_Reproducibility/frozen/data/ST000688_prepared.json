@@ -1,0 +1,18 @@
+{
+  "dataset": "ST000688",
+  "source_url": "https://api2.xialab.ca/api/download/metaboanalyst/multiple_sclerosis_test.csv",
+  "source_sha256": "c8bdf6977603178a063e954a5d579ea586913fd32889a6bdb660596f1b0815fe",
+  "prepared_sha256": "3b7185709afce8cf71a279c1a94b08674214976c0ce24cc5525b54842e920197",
+  "n": 33,
+  "d": 119,
+  "classes": {
+    "Type of MS:Benign MS": 13,
+    "Type of MS:SPMS": 20
+  },
+  "label_mapping": {
+    "Type of MS:Benign MS": 0,
+    "Type of MS:SPMS": 1
+  },
+  "orientation": "columns",
+  "provenance_note": "User-supplied example matching documented sample count, group counts and lipid count of ST000688; source-study matrix identity and upstream processing not independently verified."
+}

@@ -1,0 +1,41 @@
+% Draft insert for the revised manuscript; reconcile notation and equation labels with the original source.
+\subsection{Reliability-calibrated prototype completion and full-observation refitting}
+Let $O\in\{0,1\}^{n\times d}$ denote the outer observation mask. After the prescribed logarithmic transformation, means and standard deviations are estimated exclusively from the available entries of each training mask. Missing entries are initialized to zero in standardized space. The encoder receives the current intensity matrix $C^{(t)}$ and the fixed centered mask channel $0.25(O-\mathbf{1}\bar o^\top)$. The decoder provides $a_i=h_\phi(z_i)$, where $z_i=f_\theta([C_i^{(t)},0.25(O_i-\bar o)])$. Reconstruction is evaluated only on observed entries:
+\begin{equation}
+ L_{\rm rec}=\frac{\sum_{ij}O_{ij}(x_{ij}-a_{ij})^2}{\sum_{ij}O_{ij}+\varepsilon}.
+\end{equation}
+The latent fuzzy module retains the adaptive dissimilarity $D_{ik}=1-\exp[-\|z_i-v_k\|^2/(2\sigma_i\sigma_k+\varepsilon)]$, where $\sigma_i$ is based on the fifth-nearest-neighbor distance and $\sigma_k$ is the membership-power-weighted bandwidth. The alternating updates treat memberships, bandwidths and prototypes as fixed during each encoder gradient step. The implemented kernel loss is $L_{\rm akf}=n^{-1}\sum_{ik}u_{ik}^{\alpha}D_{ik}$. Fuzzy memberships are obtained by normalized inverse dissimilarity powers with the implementation's zero-distance handling; prototype updates use the existing adaptive-kernel fixed-point rule and separation safeguard.
+
+For fixed memberships and decoded prototypes $b_k=h_\phi(v_k)$, the minimizer of the scalar quadratic completion problem $\min_{c}\sum_k u_{ik}^{\alpha}(c-b_{kj})^2$ is
+\begin{equation}
+ p_{ij}=\frac{\sum_k u_{ik}^{\alpha}b_{kj}}{\sum_k u_{ik}^{\alpha}}.
+ \label{eq:decoded-ocs}
+\end{equation}
+This is the optimal completion principle applied in decoded latent-prototype space, rather than a novel replacement for the classical input-space OCS update. The methodological refinement is the reliability-calibrated integration with reconstruction and latent clustering, not the weighted-average identity itself. In implementation, memberships are recomputed at the snapshot, clipped for numerical safety and normalized after exponentiation.
+
+Two disjoint calibration folds $H_1,H_2\subseteq O$ are sampled without using the outer hidden entries or biological labels. Each contains approximately 10\% of the outer observations and preserves at least one observation per row and two per feature in the corresponding pilot training mask $O\setminus H_f$. Each pilot is independently fitted for 100 pretraining and 50 joint epochs. Let $p_{ij}^{(f)},a_{ij}^{(f)},x_{ij}^{(f)}$ denote its prototype estimate, decoder estimate and held-out target in the pilot's observed-training standardization. A shared coefficient is obtained from the pooled convex quadratic:
+\begin{equation}
+ \omega^*=\arg\min_{0\leq\omega\leq1}\sum_{f=1}^{2}\sum_{(i,j)\in H_f}\left[x_{ij}^{(f)}-p_{ij}^{(f)}-\omega(a_{ij}^{(f)}-p_{ij}^{(f)})\right]^2.
+\end{equation}
+Writing $b=a-p$ and $e=x-p$, the closed-form solution is $\omega^*=\Pi_{[0,1]}(\sum be/\sum b^2)$ when $\sum b^2>10^{-12}$ and $0.5$ otherwise. The bound constrains the mixing coefficient; it does not guarantee lower error on unseen missing entries. Full-observation refitting begins afresh using every outer observation, with $\omega^*$ fixed. After the fiftieth joint epoch, the completion target is fixed as $B=\operatorname{clip}(p+\omega^*(a-p),-5,5)$ in standardized coordinates. Subsequent detached completion updates are
+\begin{equation}
+ C^{(t+1)}=O\odot X+(1-O)\odot[(1-\eta)C^{(t)}+\eta B],\qquad\eta=0.25.
+\end{equation}
+Thus observed entries and the mask channel are preserved, and the next encoder pass depends on the updated intensities. With 200 joint epochs the implementation performs 149 completion updates (after epochs 51 through 199). The completion target is not differentiated through the neural loss.
+
+\subsection{Norm-budget gradient safeguard}
+Let $r=\nabla_\theta L_{\rm rec}$ and $g=\lambda_c\nabla_\theta(L_{\rm akf}+\lambda_vL_v+\mu L_I)$, with $L_v$ the squared variance-floor deficit averaged across latent dimensions and $L_I$ the radial-energy concentration penalty. More precisely, $L_v=q_z^{-1}\sum_j[0.5s_{j,0}-s_j]_+^2$ with $s_j=\sqrt{\operatorname{Var}(Z_{:j})+10^{-8}}$ and pretrained reference standard deviations $s_{j,0}$. Define $e_i=\|z_i-\bar z\|^2$, $w_i=e_i/\sum_l e_l$, $C_Z=\sum_iw_i^2$, and $L_I=\tfrac12[(C_Z-\max\{1/n,0.75C_{Z,0}\})/C_{Z,0}]_+^2$ for a noncollapsed embedding. The implementation checks numerical validity of the concentration.
+The reconstruction-conflict correction and variance-based scale are
+\begin{align}
+ g_p&=g-\frac{\min(r^\top g,0)}{\|r\|^2+\varepsilon}r,\\
+ A&=(\nabla_\theta L_v)^\top r,\qquad B_v=(\nabla_\theta L_v)^\top g_p,\\
+ s_v&=\begin{cases}1,&B_v\geq0,\\\operatorname{clip}(A/(-B_v),0,1),&B_v<0, A\geq0,\\0,&\text{otherwise.}\end{cases}
+\end{align}
+The final encoder direction, supplied to Adam, is
+\begin{equation}
+ s=\min\left(s_v,\frac{\tau\|r\|}{\|g_p\|+10^{-12}}\right),\qquad
+ d_\theta=r+sg_p+\beta\nabla_\theta R_{\rm reg}.
+\end{equation}
+The decoder receives $\nabla_\phi(L_{\rm rec}+\beta R_{\rm reg})$. Consequently, $\|sg_p\|\leq\tau\|r\|$ before the adaptive optimizer update. This bound is not a monotonic-decrease theorem for the post-Adam loss, and the variance-direction condition can be infeasible. We quantify the stability--clustering trade-off empirically rather than claiming convergence or universal improvement.
+
+\paragraph{Configuration.} A single configuration was fixed before the primary new-seed confirmation: $\alpha=2.5$, $\lambda_c=2$, $\lambda_v=1$, $\mu=1$, $\tau=0.75$, $\beta=10^{-6}$, Adam learning rate $10^{-3}$, hidden sizes $(128,64)$, and latent dimension $\min(10,\max(2,\lfloor d/4\rfloor))$. The number of clusters was fixed to two using the benchmark design; class labels were not used to fit the clustering model. The proposed configuration was selected using development-set ARI and engineering diagnostics after additional search; external baseline configurations were retained from earlier tuning rather than retuned for this additional search. The resulting unequal tuning histories limit the interpretation of comparative results. All methods used the same outer masks within a condition. The ten-seed confirmation was performed without parameter updates based on its outcomes; this is independent-seed confirmation on the same five cohorts, not independent biological-cohort validation.

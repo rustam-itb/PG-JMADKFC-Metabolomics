@@ -1,0 +1,242 @@
+[
+  {
+    "dataset": "MTBLS161_prepared",
+    "mechanism": "MAR",
+    "seed": 100003,
+    "outer_observed": 1369,
+    "fold_size": 137,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS161_prepared",
+    "mechanism": "MAR",
+    "seed": 100019,
+    "outer_observed": 1369,
+    "fold_size": 137,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS161_prepared",
+    "mechanism": "MAR",
+    "seed": 100043,
+    "outer_observed": 1369,
+    "fold_size": 137,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS161_prepared",
+    "mechanism": "MNAR",
+    "seed": 100003,
+    "outer_observed": 1369,
+    "fold_size": 137,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS161_prepared",
+    "mechanism": "MNAR",
+    "seed": 100019,
+    "outer_observed": 1369,
+    "fold_size": 137,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS161_prepared",
+    "mechanism": "MNAR",
+    "seed": 100043,
+    "outer_observed": 1369,
+    "fold_size": 137,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS404_prepared",
+    "mechanism": "MAR",
+    "seed": 100003,
+    "outer_observed": 17664,
+    "fold_size": 1766,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS404_prepared",
+    "mechanism": "MAR",
+    "seed": 100019,
+    "outer_observed": 17664,
+    "fold_size": 1766,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS404_prepared",
+    "mechanism": "MAR",
+    "seed": 100043,
+    "outer_observed": 17664,
+    "fold_size": 1766,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS404_prepared",
+    "mechanism": "MNAR",
+    "seed": 100003,
+    "outer_observed": 17664,
+    "fold_size": 1766,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS404_prepared",
+    "mechanism": "MNAR",
+    "seed": 100019,
+    "outer_observed": 17664,
+    "fold_size": 1766,
+    "status": "PASS"
+  },
+  {
+    "dataset": "MTBLS404_prepared",
+    "mechanism": "MNAR",
+    "seed": 100043,
+    "outer_observed": 17664,
+    "fold_size": 1766,
+    "status": "PASS"
+  },
+  {
+    "dataset": "ST000688_prepared",
+    "mechanism": "MAR",
+    "seed": 100003,
+    "outer_observed": 3142,
+    "fold_size": 314,
+    "status": "PASS"
+  },
+  {
+    "dataset": "ST000688_prepared",
+    "mechanism": "MAR",
+    "seed": 100019,
+    "outer_observed": 3142,
+    "fold_size": 314,
+    "status": "PASS"
+  },
+  {
+    "dataset": "ST000688_prepared",
+    "mechanism": "MAR",
+    "seed": 100043,
+    "outer_observed": 3142,
+    "fold_size": 314,
+    "status": "PASS"
+  },
+  {
+    "dataset": "ST000688_prepared",
+    "mechanism": "MNAR",
+    "seed": 100003,
+    "outer_observed": 3142,
+    "fold_size": 314,
+    "status": "PASS"
+  },
+  {
+    "dataset": "ST000688_prepared",
+    "mechanism": "MNAR",
+    "seed": 100019,
+    "outer_observed": 3142,
+    "fold_size": 314,
+    "status": "PASS"
+  },
+  {
+    "dataset": "ST000688_prepared",
+    "mechanism": "MNAR",
+    "seed": 100043,
+    "outer_observed": 3142,
+    "fold_size": 314,
+    "status": "PASS"
+  },
+  {
+    "dataset": "human_cachexia_prepared",
+    "mechanism": "MAR",
+    "seed": 100003,
+    "outer_observed": 3881,
+    "fold_size": 388,
+    "status": "PASS"
+  },
+  {
+    "dataset": "human_cachexia_prepared",
+    "mechanism": "MAR",
+    "seed": 100019,
+    "outer_observed": 3881,
+    "fold_size": 388,
+    "status": "PASS"
+  },
+  {
+    "dataset": "human_cachexia_prepared",
+    "mechanism": "MAR",
+    "seed": 100043,
+    "outer_observed": 3881,
+    "fold_size": 388,
+    "status": "PASS"
+  },
+  {
+    "dataset": "human_cachexia_prepared",
+    "mechanism": "MNAR",
+    "seed": 100003,
+    "outer_observed": 3881,
+    "fold_size": 388,
+    "status": "PASS"
+  },
+  {
+    "dataset": "human_cachexia_prepared",
+    "mechanism": "MNAR",
+    "seed": 100019,
+    "outer_observed": 3881,
+    "fold_size": 388,
+    "status": "PASS"
+  },
+  {
+    "dataset": "human_cachexia_prepared",
+    "mechanism": "MNAR",
+    "seed": 100043,
+    "outer_observed": 3881,
+    "fold_size": 388,
+    "status": "PASS"
+  },
+  {
+    "dataset": "plasma_nmr_prepared",
+    "mechanism": "MAR",
+    "seed": 100003,
+    "outer_observed": 2952,
+    "fold_size": 295,
+    "status": "PASS"
+  },
+  {
+    "dataset": "plasma_nmr_prepared",
+    "mechanism": "MAR",
+    "seed": 100019,
+    "outer_observed": 2952,
+    "fold_size": 295,
+    "status": "PASS"
+  },
+  {
+    "dataset": "plasma_nmr_prepared",
+    "mechanism": "MAR",
+    "seed": 100043,
+    "outer_observed": 2952,
+    "fold_size": 295,
+    "status": "PASS"
+  },
+  {
+    "dataset": "plasma_nmr_prepared",
+    "mechanism": "MNAR",
+    "seed": 100003,
+    "outer_observed": 2952,
+    "fold_size": 295,
+    "status": "PASS"
+  },
+  {
+    "dataset": "plasma_nmr_prepared",
+    "mechanism": "MNAR",
+    "seed": 100019,
+    "outer_observed": 2952,
+    "fold_size": 295,
+    "status": "PASS"
+  },
+  {
+    "dataset": "plasma_nmr_prepared",
+    "mechanism": "MNAR",
+    "seed": 100043,
+    "outer_observed": 2952,
+    "fold_size": 295,
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "random_tests": 1000,
+  "max_objective_excess_over_grid": 0.0,
+  "max_pooled_concatenated_difference": 6.661338147750939e-16,
+  "lower_endpoint": 4,
+  "upper_endpoint": 2,
+  "zero_disagreement_fallback": "passed",
+  "model_training_fits": 0
+}

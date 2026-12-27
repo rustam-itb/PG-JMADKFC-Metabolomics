@@ -1,0 +1,9 @@
+120 300 F10 success 
+150 300 F00 success 
+180 300 F10 success 
+/usr/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/loky-627-yuz76nm3', '/loky-627-pn_glatp', '/loky-627-f0r4453b', '/loky-627-52xg4kpu', '/loky-627-2g6afhm9'}
+  warnings.warn(
+210 300 F10 success 
+240 300 F10 success 
+270 300 F10 success 
+300 300 F10 success 

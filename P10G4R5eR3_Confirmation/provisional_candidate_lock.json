@@ -1,0 +1,52 @@
+{
+  "status": "PROVISIONAL_LOCK_ONLY",
+  "method_name": "PG-JMADKFC",
+  "selected_cell": "I1_mu1_k0.75",
+  "selection_basis": "predeclared label-free G4R.2 screen and independent-seed confirmation; all nine checks passed",
+  "selection_config_sha256_archived": "c3a1306314e2943ab6df18b78b261eed8765b59ea5ecc5837e76700da270ae3b",
+  "config": {
+    "influence_weight": 1.0,
+    "reference_threshold_coefficient": 0.75,
+    "gradient_scaling": "variance_only",
+    "variance_weight": 0.1,
+    "variance_floor": 0.5,
+    "alpha": 2.5,
+    "lambda_cluster": 1.0,
+    "omega": 0.5,
+    "completion_eta": 0.25,
+    "completion_clip": 5.0,
+    "burnin_epochs": 50,
+    "pretrain_epochs": 100,
+    "joint_epochs": 200,
+    "mask_scale": 0.25,
+    "prototype_min_sep_fraction": 0.25,
+    "q": 5,
+    "beta_reg": 1e-06,
+    "learning_rate": 0.001,
+    "latent_dimension": "min(10,max(2,floor(d/4)))",
+    "hidden_units": [
+      128,
+      64
+    ],
+    "optimizer": "Adam",
+    "tol": 0
+  },
+  "reference": "R11 internal reference only",
+  "scope": "three development matrices, 54 matched confirmation conditions, no labels or outer recovery scoring",
+  "next": "G4R.5 fresh matched external metrics and mechanism revalidation; G4R.6 untouched datasets; historical numerical drift remains unresolved",
+  "frozen_file_sha256": {
+    "run_screen.py": "2d0da2dc9fe0241386493986a24611c27d7be9abede9afb31f26b6e4f5690dac",
+    "reference_variant.py": "5ce1f011bf24cfcb0e4e6d8762476b554ebd4fe5f4d5a33991df0e5b8ed93c62",
+    "influence_math.py": "e37a613c1e4545adc8bbf4d1bed7c0080bc2d9527c9f7a9d161db2fe1744c09a",
+    "environment_lock.json": "dbfa61920fa3641d6f7fec9a2dce57ed54602dbd7653eeffd1a6a0536940f74a",
+    "PROTOCOL_G4R3_G4R4.md": "13f89ab17d8d2d8e7b89dfa0c057ad724a4c18c84b5b88fa04903c5378ced007",
+    "screening_recommendation.json": "65ddff6b13551d7b04f8551d635b5cb4389efd20ca3c03fc67b7d89aa93c0134",
+    "screen_decision.json": "3a76712c412fb962f279c7c897bd13c8bdfc9313efda0d783ada829e32e2e333",
+    "confirmation_decision.json": "679fff96eceff568072d1aae1617a31667233d1d023790da90710922c5abe9d0",
+    "confirmation_gates.csv": "689f70163595d2c65413a6c31b0cd0021fd406657bf58d8c562b4e0471009509",
+    "run_confirmation.py": "81208a0124d747d1f484d40065a667510b220156b9683d09fb0b4ea74afba6e7",
+    "analyze_confirmation.py": "4b450c7dde05f16175fb2fdee0a9324bc18720d9f8c952391b455e607e974c0f",
+    "launch.py": "382ef580bb31dd85d8f52588b6d4bcf4ca8de218a614e2eff7cd01b185f09ed3"
+  },
+  "canonical_config_sha256": "e8577a9775be06a85ed0ac8e9f2e352271f709bf7a77331adf78c1ea428b571a"
+}

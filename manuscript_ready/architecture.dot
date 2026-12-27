@@ -1,0 +1,25 @@
+digraph PG {
+ graph [rankdir=TB, splines=polyline, bgcolor=white, nodesep=.30, ranksep=.47, pad=.15, fontname="Arial", label="PG-JMADKFC: fixed Z01 architecture", labelloc=t, fontsize=16];
+ node [shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#555555", fontname="Arial", fontsize=11, margin=".14,.09"];
+ edge [fontname="Arial", fontsize=9, color="#424242", arrowsize=.7];
+ obs [label="Outer observed intensities X and mask O\nObserved-only normalization"];
+ subgraph cluster_cal {label="Stage A — reliability calibration"; color="#b0b0b0"; style=rounded;
+ fold [label="Two disjoint 10% observed-entry holdouts\nEach pilot uses its own remaining observations"];
+ pil1 [label="Pilot 1\n100 pretrain + 50 joint epochs"];
+ pil2 [label="Pilot 2\n100 pretrain + 50 joint epochs"];
+ pool [label="Held-out predictions p, a and observed targets\nPooled constrained least squares → freeze ω"];
+ fold->pil1; fold->pil2; pil1->pool;pil2->pool;{rank=same;pil1;pil2;}}
+ subgraph cluster_refit {label="Stage B — fresh full-observation refit (100 + 200 epochs)"; style=rounded;color="#999999";
+ input [label="Input intensity channel Cᵗ\nCentered mask channel 0.25(O − column mean)"];
+ enc [label="Encoder fθ\nLatent representation Z"];
+ dec [label="Decoder hφ\nReconstruction a"];
+ akf [label="Adaptive kernel fuzzy clustering\nLocal bandwidths, memberships U, prototypes V"];
+ loss [label="Masked reconstruction loss\nObserved entries only"];
+ closs [label="Kernel fuzzy loss + variance penalty\n+ radial influence penalty"];
+ grads [label="Encoder: projected clustering gradient\nVariance-based scaling + norm cap τ=0.75\nDecoder: reconstruction + regularization"];
+ target [label="After joint epoch 50\nDecode V, fuzzy-weighted prediction p\nFrozen clipped target p+ω(a−p)"];
+ update [label="Detached gradual completion η=0.25\nMissing entries only; observed entries preserved"];
+ input->enc;enc->dec;enc->akf;dec->loss;akf->closs;loss->grads;closs->grads;grads->enc [style=dashed,label="Adam update",constraint=false];grads->dec [style=dashed,constraint=false];akf->target;dec->target;target->update;update->input [style=dotted,label="next epoch",constraint=false];{rank=same;dec;akf;}{rank=same;loss;closs;}}
+ output [label="Final memberships, latent/decoded prototypes\nCompleted profiles and hard partition",fillcolor="#e5e5e5"];
+ obs->fold;obs->input [label="all outer observations"];pool->target [label="fixed ω"];akf->output;update->output;
+}

@@ -1,0 +1,16 @@
+{
+  "primary_fits": 1600,
+  "primary_conditions": 100,
+  "primary_methods": 16,
+  "significant_positive_ARI_contrasts": 15,
+  "factorial_fits": 400,
+  "new_factorial_controls": 300,
+  "development_estimator_fits": 210,
+  "guard_control_fits": 100,
+  "robustness_fits_including_internal_control": 630,
+  "cross_rate_evaluations": 960,
+  "strength_fits_including_reused": 90,
+  "recovery_only_SVD_fits_recomputed": 100,
+  "prepared_matrices_verified": 5,
+  "scope": "Archived-fit verification plus deterministic SVD recovery; no neural retraining or independent biological validation."
+}

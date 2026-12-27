@@ -1,0 +1,27 @@
+{
+  "omega": 0.5,
+  "lambda_cluster": 1.0,
+  "alpha": 2.5,
+  "q_neighbors": 5,
+  "mask_scale": 0.25,
+  "variance_weight": 0.1,
+  "variance_floor": 0.5,
+  "min_sep_fraction": 0.25,
+  "completion_eta": 0.25,
+  "burnin_epochs": 50,
+  "latent_dim": "default",
+  "latent_dim_rule": "min(10,max(2,d//4))",
+  "clusters": 2,
+  "pretrain_epochs": 100,
+  "joint_epochs": 200,
+  "learning_rate": 0.001,
+  "beta_reg": 1e-06,
+  "completion_clip": 5.0,
+  "hidden_dims": [
+    128,
+    64
+  ],
+  "dropout": 0.0,
+  "gradient_rule": "E4 variance-aware scaling (one-sided projection then largest feasible scale)",
+  "status": "locked candidate for E4-V; not final publication model"
+}

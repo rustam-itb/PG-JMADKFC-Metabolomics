@@ -1,0 +1,4 @@
+contrast,delta,positive_blocks,negative_blocks,p_raw,p_Holm
+clustering_given_completion,0.02283419861329597,9,1,0.005859375,0.017578125
+completion_given_clustering,0.0076065643233252335,8,2,0.0234375,0.046875
+interaction,0.003415997901177809,6,4,0.486328125,0.486328125

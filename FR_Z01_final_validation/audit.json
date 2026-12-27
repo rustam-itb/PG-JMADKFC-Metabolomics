@@ -1,0 +1,26 @@
+{
+  "robustness_new": 630,
+  "robustness_conditions": 90,
+  "baseline_retraining_without_retuning": 450,
+  "Z01_new": 90,
+  "no_cap_control_new": 90,
+  "factorial_new": 300,
+  "factorial_planned": 300,
+  "complete_factorial_seed_blocks": [
+    120011,
+    120017,
+    120041,
+    120047,
+    120049,
+    120067,
+    120077,
+    120079,
+    120091,
+    120097
+  ],
+  "matched_masks_sources": true,
+  "baseline_retuning": 0,
+  "independent_biological_validation": false,
+  "interpretability": "same-cohort structural agreement and ranking stability; not biological validation",
+  "selection": "fixed Z01; all scenarios included; no changes based on results"
+}

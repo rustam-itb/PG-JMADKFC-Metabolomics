@@ -1,0 +1,116 @@
+{
+  "reference_replays": [
+    {
+      "reference": "GI-full",
+      "condition": [
+        "MTBLS161",
+        "MAR",
+        0.2,
+        80101
+      ],
+      "fields": 38,
+      "differences": [],
+      "status": "success",
+      "exact": true
+    },
+    {
+      "reference": "SC",
+      "condition": [
+        "MTBLS161",
+        "MAR",
+        0.2,
+        80101
+      ],
+      "fields": 51,
+      "differences": [],
+      "status": "success",
+      "exact": true
+    }
+  ],
+  "epoch50_exact_p_a": [
+    true,
+    true
+  ],
+  "fixed_weight_equivalence": {
+    "membership_": true,
+    "labels_": true,
+    "latent_": true,
+    "centers_": true,
+    "completion_": true,
+    "X_reconstructed_": true,
+    "static_candidate": true,
+    "epoch_records": true
+  },
+  "hidden_value_invariance": {
+    "membership_": true,
+    "labels_": true,
+    "latent_": true,
+    "centers_": true,
+    "completion_": true,
+    "X_reconstructed_": true,
+    "static_candidate": true,
+    "epoch_records": true
+  },
+  "synthetic_FR": {
+    "omega": 0.15763987086593856,
+    "pilots": [
+      {
+        "seed": 72122,
+        "train_hash": "c88a269336df645f4872d92662d6c84e013a5e4ae31405f88b238122dcda6d36",
+        "cal_hash": "b5fbc5a4d8dafdc9eb4764d49c27c2e3cb408330a00170ef8214873127ad9452",
+        "cal_count": 37,
+        "snapshot_p_hash": "2fc918c6e23641944e3e1c6e51952a949e7ffbfd90e9f33318197a34c4a22963",
+        "snapshot_a_hash": "ccd3da0d8bd7645542a8f68d3ee56332b40d06727d13f271e82f9d8ff2ceea0b",
+        "updates": 0,
+        "joint_epochs": 50
+      },
+      {
+        "seed": 72232,
+        "train_hash": "330de617c43ab510dfd11cd0a12f9f70f9b0b904b3de541bd942619b522e41ba",
+        "cal_hash": "33cb8d73600e00fd8a67e92671754589cc499d6ca516878153f93bae4befbbc2",
+        "cal_count": 37,
+        "snapshot_p_hash": "0f45da169b6816653420cdc5be6ba22b40d5134f11028dece698a976fddc2dfd",
+        "snapshot_a_hash": "7153b5fea3cfb091b07e14085b7d56d1a93b06fade46d1daa436e66077b6a9dd",
+        "updates": 0,
+        "joint_epochs": 50
+      }
+    ],
+    "outer_hash": "db7f7f729ab3b234e9151ff1fc8592eba298f9154783a2743c0a79b2c42bf083",
+    "updates": 149,
+    "min_cluster": 19,
+    "elapsed_seconds": 3.104421215000002
+  },
+  "synthetic_FR_second": {
+    "omega": 0.15763987086593856,
+    "pilots": [
+      {
+        "seed": 72122,
+        "train_hash": "c88a269336df645f4872d92662d6c84e013a5e4ae31405f88b238122dcda6d36",
+        "cal_hash": "b5fbc5a4d8dafdc9eb4764d49c27c2e3cb408330a00170ef8214873127ad9452",
+        "cal_count": 37,
+        "snapshot_p_hash": "2fc918c6e23641944e3e1c6e51952a949e7ffbfd90e9f33318197a34c4a22963",
+        "snapshot_a_hash": "ccd3da0d8bd7645542a8f68d3ee56332b40d06727d13f271e82f9d8ff2ceea0b",
+        "updates": 0,
+        "joint_epochs": 50
+      },
+      {
+        "seed": 72232,
+        "train_hash": "330de617c43ab510dfd11cd0a12f9f70f9b0b904b3de541bd942619b522e41ba",
+        "cal_hash": "33cb8d73600e00fd8a67e92671754589cc499d6ca516878153f93bae4befbbc2",
+        "cal_count": 37,
+        "snapshot_p_hash": "0f45da169b6816653420cdc5be6ba22b40d5134f11028dece698a976fddc2dfd",
+        "snapshot_a_hash": "7153b5fea3cfb091b07e14085b7d56d1a93b06fade46d1daa436e66077b6a9dd",
+        "updates": 0,
+        "joint_epochs": 50
+      }
+    ],
+    "outer_hash": "db7f7f729ab3b234e9151ff1fc8592eba298f9154783a2743c0a79b2c42bf083",
+    "updates": 149,
+    "min_cluster": 19,
+    "elapsed_seconds": 2.927998611000021
+  },
+  "synthetic_model_fits": 9,
+  "historical_reference_fits": 2,
+  "development_screening_fits": 0,
+  "untouched_evaluation_fits": 0
+}

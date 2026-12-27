@@ -1,0 +1,27 @@
+{
+  "screening_fits": 108,
+  "success": 108,
+  "matched_conditions": 18,
+  "matched_integrity": true,
+  "eligible": [
+    "SC",
+    "FC",
+    "DG",
+    "DF"
+  ],
+  "decision": "SC",
+  "status": "SCREENING_RECOMMENDATION_ONLY",
+  "reference_labels_scored": false,
+  "outer_hidden_truth_scored": false,
+  "minimum_cluster": 13,
+  "warnings": 0,
+  "epoch_records": 21600,
+  "calibration_records": 13446,
+  "cal_entries": 12602,
+  "eval_entries": 12602,
+  "train_entries": 100824,
+  "min_train_row": 1,
+  "min_train_feature": 21,
+  "min_cal_feature": 0,
+  "zero_cal_features": 4
+}

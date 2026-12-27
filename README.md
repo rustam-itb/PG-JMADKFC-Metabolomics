@@ -1,133 +1,93 @@
-# PG-JMADKFC — Reproducible Code and Experiments
+# PG-JMADKFC for Incomplete Metabolomics Data
 
-**Prototype-Guided Joint Missingness-Aware Deep Kernel Fuzzy Clustering for Incomplete Metabolomics Data**
+**Prototype-Guided Joint Missingness-Aware Deep Kernel Fuzzy Clustering** — Round 2 computational evidence, fixed configuration Z01. Repository release: **2026-12-27**.
 
-This repository provides the **actual Python implementation** of PG-JMADKFC and the computational materials supporting the major-revision experiments reported in *Uncertainty-Preserving Deep Kernel Fuzzy Clustering with Interpretable Prototypes for Incomplete Metabolomics Data* (Scientific Reports, manuscript under revision). This repository is a research artifact; it does **not** claim paper acceptance or publication.
+This repository package accompanies the revised manuscript *Prototype-Guided Deep Kernel Fuzzy Clustering with Iterative Missing-Entry Refinement for Incomplete Metabolomics Data*. It includes the exact recovered training sources, prepared benchmark inputs, fixed baseline parameters, experiment plans, archived fit-level results and independent summary scripts. Historical source directories retain their original names because imports and source hashes depend on them. The proposed method in the revised manuscript is Z01; historical candidate methods are not additional external baselines.
 
-## What is included
+## Verify the released tables (lightweight)
 
-| Location | Purpose |
-|---|---|
-| `src/` | Original research implementation used for PG-JMADKFC and 11 comparison algorithms, retained without silently modifying the research code |
-| `scripts/reproduce_paper_benchmark.py` | New three-dataset, 12-method wrapper for the **reported** benchmark (bypasses historical six-dataset protocol validation) |
-| `scripts/prepare_three_datasets.py` | Convert the exact study-prepared source tables into analytic NPZ matrices |
-| `scripts/run_ablation.py` | All 12 PG configurations, missingness sensitivity (`gamma` and MCAR) |
-| `scripts/run_imputation.py` | Completion comparison against mean, median, KNN, MICE, and iterative SVD |
-| `scripts/run_perturbation.py` | Post-training observed-feature permutation sensitivity |
-| `scripts/phenotype_assoc.py` | Exploratory *post-fit* association of features with reference phenotypes |
-| `scripts/analyze_results.py` | Generate ablation, sensitivity, completion, prototype/profile and significance tables from JSON |
-| `scripts/verify_results.py` | Audit included result files without rerunning model training |
-| `results/benchmark/` | Fixed main evaluation: 2,160 fit rows and 216 scenario-level mean/SD rows |
-| `ablation_runs/`, `imputation_runs/`, `perturbation_runs/` | Saved individual computation outputs (no patient-level intensities) |
-| `final_analysis/` | Published-table inputs, numerical audit, and analysis manifest |
-| `data/README.md` | Source datasets, provenance and reproduction instructions |
-
-Only **PG-JMADKFC** is presented as the proposed method. The model source also contains historical development classes retained for traceability; they are **not included as separate comparison methods** in the reported 12-method paper benchmark.
-
-## Study protocol
-
-- Datasets: MTBLS161 (59 samples, 29 metabolites), MTBLS404 (184, 120), Human Cachexia (77, 63).
-- Primary simulated missingness: MAR / MNAR at rates 10%, 20%, 30%, `gamma=3`.
-- Repeated seeds: `1061 2081 3109 4127 5147 6163 7187 8209 9221 10243`.
-- Proposed-model configuration: `c=2`, fuzzy exponent `alpha=2`, 100 reconstruction pretraining epochs + 200 joint epochs, burn-in 50 epochs, completion step 0.25.
-- Main reported comparison: PG-JMADKFC + **11** published-method benchmark implementations = **2,160 fits** (3 datasets × 2 mechanisms × 3 rates × 10 seeds × 12 methods).
-- Additional analyses: 12-component-variant experiment including control (2,160 fits), MAR/MNAR `gamma` sensitivity plus MCAR (630 fits including controls), 1,080 masked-entry completion evaluations, and 30 feature-perturbation models. Counts across experiments overlap; do not add them as unique base fits.
-- Class labels are used only after unsupervised training, for ARI/NMI/ACC and post-fit phenotype association.
-
-## Environment
-
-Use Python 3.10+ (preferably 3.11), a CPU-capable PyTorch installation, and install:
+A lightweight verification path is available for readers who want to inspect the archived evidence without installing a neural-learning stack. It recomputes summary statistics, paired tests, rate-balanced comparisons and structural statistics; it uses the original archived per-mask iterative-SVD recovery rows.
 
 ```bash
 python -m venv .venv
-# Linux/macOS: source .venv/bin/activate
-# Windows: .venv\Scripts\activate
-python -m pip install --upgrade pip
+source .venv/bin/activate
+python -m pip install -r requirements-verification.txt
+python scripts/check_release.py
+python scripts/verify_results.py --archived-svd --output verification_outputs
+```
+
+This path was checked for this release; all 16 regenerated numerical CSVs agreed with the archived CSVs within numerical tolerance. It does not replay SVD or retrain any neural model. See `results/release_audit_2026-12-27.json` for the verification scope. Use a new or empty output directory for each invocation.
+
+## Full numerical verification and model replay
+
+Python 3.13 on Linux x86_64 with AVX2 is recommended. The recorded numerical environment used Python 3.13.5, PyTorch 2.10.0+cpu, NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0, and one numerical-library thread per fit. Full historical environment details are in `FR1_implementation/environment_current.json` and `P10G4R5c_Factorial/environment_amd.json`. The requirements file pins the principal packages, not a portable bitwise-identical environment for all platforms.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
+python scripts/check_release.py
+python scripts/verify_results.py --output verification_outputs
 ```
 
-The requirements define compatible lower bounds, not a bitwise reproducibility guarantee across all hardware/software stacks. Run `python scripts/print_environment.py` to capture the versions actually installed. The archived metrics pass numerical integrity checks, but an additional fresh PG training run did **not** exactly match one archived score despite an identical mask; consult `docs/REPRODUCIBILITY_AUDIT.md` before making any exact-replay claim. Agreement may depend on execution environment and numerical kernels; the immediate cause is not yet resolved.
+The last command, without `--archived-svd`, recomputes the primary statistics, factorial and norm-budget contrasts, the cross-rate metrics, 100 fixed-rank iterative SVD recovery references, strength summaries and structural prototype statistics. It does not retrain neural models or perform hyperparameter selection. The released summary CSVs are under `results/`. Use a new output directory if you have already run lightweight verification.
 
-## Fast verification (no sample-level data required)
+### Replay a fixed fit
 
 ```bash
-python scripts/verify_results.py
+python scripts/replay_fit.py primary --method Z01 --output replay_outputs/z01.jsonl
+python scripts/replay_fit.py primary --method FCM-Mean --output replay_outputs/fcm_mean.jsonl
 ```
 
-The verification checks archived main benchmark size/methods, ablation records, completion records, numerical means reported in the manuscript, and the JSON-level source/mask identities. **This is a static integrity check, not a fresh training replay.**
+The default replays the first matching archived job. Use `--limit N` or `--all` to extend the replay; omit `--method` to include every method in the specified panel. The output file must not exist. The original runners and archived raw results are never overwritten by this wrapper. Other panel arguments: `estimator`, `factorial`, `guard`, `robustness`, `strength`. The factorial panel replays the 300 new controls; its 100 full-model outcomes are from `primary`. The strength panel replays the 60 new fits for gamma 1 and 5; gamma 3 reuses 30 primary fits. The development estimator panel replays six controls; the 30 development Z01 results are preserved in `FR_targeted3/fits.jsonl`. Replay is sequential to keep its behavior simple; full neural replays can be computationally expensive.
 
-## Reproduce one PG-JMADKFC model fit
+The archived training code includes a historical new-seed audit that scans available JSONL files; subsequent diagnostics intentionally reuse primary seeds. Use the new replay wrapper rather than rerunning that historical orchestration entry point on this cumulative archive. Numerical equivalence depends on the actual environment. Two primary replay smoke tests are recorded in `results/replay_smoke_test.json`.
 
-1. Obtain the **exact study-prepared** input tables, follow `data/README.md`, and prepare the NPZ files.
-2. Run:
+## Repository map
 
-```bash
-python scripts/reproduce_paper_benchmark.py --dataset MTBLS161 --mechanism MAR --rate 0.10 --seed 1061 --method PG-JMADKFC
-```
+| Path | Contents |
+|---|---|
+| `FR1_implementation/` | Observed-only calibration pilots, full-observation refit and detached completion |
+| `FR_targeted3/run_targeted.py` | Fixed Z01 parameter binding and reconstruction-relative norm budget |
+| `P10G4R1_Reproducibility/frozen/` | Prepared datasets, baseline configuration definitions, baseline and shared algorithm implementations |
+| `FR_Z01_evidence/` | Primary benchmark, development estimator controls, norm-budget comparison, plans and raw records |
+| `FR_Z01_final_validation/` | Additional missingness scenarios, complete secondary factorial controls, structural interpretation |
+| `FR_Z01_strength/` | Missingness-strength diagnostic |
+| `manuscript_ready/` | Historical preparation evidence, 40-candidate summaries, development ledgers, draft figure sources and metadata |
+| `results/` | Recomputed final numerical tables, test report and smoke replay summary |
+| `scripts/` | Non-destructive replay and verification entry points |
+| `archive_notes/`, `R4f/`, `P10G4R5*`, `FR1_*`, `FR_extension/`, `FR_targeted_report/` | Historical provenance and code dependencies; not additional final confirmation results |
 
-The default output is under `results/reproduced/`. The wrapper runs 100+200 epochs unless `--smoke` is set explicitly; a reduced-epoch smoke run **must not** be used for manuscript-level numeric comparisons.
+The file `P10G4R1_Reproducibility/frozen/src/pg_jmadkfc.py` is a historical base implementation. The final Z01 fit is obtained through `FR_targeted3/run_targeted.py`, `FR1_implementation/fr_core.py` and the linked frozen classes. For the final method, use the replay entry point rather than a legacy `run_one.py` invocation.
 
-To run a representative baseline:
+## Evaluation scope and configuration selection
 
-```bash
-python scripts/reproduce_paper_benchmark.py --dataset MTBLS161 --mechanism MAR --rate 0.10 --seed 1061 --method DEC
-```
+- Primary: five reused datasets, MAR/MNAR 20%, ten matched new seed blocks, 16 methods (Z01 and 15 fixed baselines), 1,600 fits. The baseline settings are preserved in `plan_confirm.json` and `frozen/locked_baselines.json`.
+- Development: 40 proposed candidate configurations, 30 conditions per complete configuration; additional label-assisted selection was applied to the proposed method while the baseline configurations were retained from their earlier protocol. The configuration-selection histories and search budgets were not identical. Reference labels are excluded from model fitting and calibration; they were used in development assessment. No confirmation-stage retuning was performed. This is a matched-condition comparison of evaluated fixed configurations, not a comparison of equally optimized algorithms.
+- Secondary factorial: 300 new controls plus 100 reused full-model primary outcomes. The two conditional ARI effects are significant after Holm adjustment; the interaction is not. This analysis was designed after the primary outcomes.
+- Guard: 100 matched uncapped controls; stability benefits coexist with clustering and recovery trade-offs. No noninferiority claim.
+- Robustness: 630 fits, including an internal uncapped control; five common external baselines. The 10–30% rate-balanced summary assigns equal weight to the rate-specific means (30, 100, 30 conditions per method). The six-method cross-rate comparison is descriptive; it is not inference against all 15 baselines.
+- Strength: 60 new fits and 30 reused primary fits, 15 per mechanism–strength combination, fixed missingness rate 20%. The additional stress and strength studies are not independent biological-cohort validation.
 
-To run the full 2,160-job main benchmark (will take substantial compute):
+## Primary evidence at a glance
 
-```bash
-python scripts/reproduce_paper_benchmark.py --all --max-jobs 2160
-```
+| Quantity | Archived result |
+|---|---:|
+| Primary mean ARI | 0.101585 |
+| Primary mean NMI | 0.082593 |
+| Primary mean ACC | 0.655028 |
+| ARI gain over MICE+DEC | +0.020543 (25.35%) |
+| Positive ARI contrasts after Holm correction | 15/15 |
+| Rate-balanced ARI (10%, 20%, 30%) | 0.098363 |
+| Rate-balanced NMI | 0.081050 |
+| Rate-balanced ACC | 0.649843 |
 
-The runner skips existing successful JSON files. The original result rows in `results/benchmark/` are an immutable numerical reference, not files to overwrite.
+These values describe the evaluated fixed configurations, not independent-cohort generalization. See the full tables, uncertainty estimates, unfavorable comparisons and diagnostic trade-offs below.
 
-## Reproduce reviewer-requested additional experiments
+## Evidence index
 
-After preparing the three input arrays, run commands from the repository root:
+See [RESULTS_INDEX.md](RESULTS_INDEX.md) for the correspondence between manuscript Tables 6–16 and the verification outputs. Historical draft figure numbering under `manuscript_ready/figures/` is not the final manuscript numbering. The missingness-strength plot was regenerated from the final Table 15 data in `results/figures/` with final Figure 6 naming; it is not asserted to be a byte-identical copy of the manuscript artwork.
 
-```bash
-python scripts/run_ablation.py --workers 3
-python scripts/run_ablation.py --workers 3 --variants global-bandwidth-kernel zero-target-reconstruction without-clustering-gradient
-python scripts/run_ablation.py --workers 3 --variants mask-scale-0.10 mask-scale-0.50
-python scripts/run_ablation.py --workers 3 --variants PG-control --gamma 1
-python scripts/run_ablation.py --workers 3 --variants PG-control --gamma 5
-python scripts/run_ablation.py --workers 3 --variants PG-control --mechanisms MCAR
-python scripts/run_imputation.py --workers 3
-python scripts/run_perturbation.py --workers 3
-python scripts/phenotype_assoc.py
-python scripts/analyze_results.py
-python scripts/write_manuscript_insert.py
-```
+## Limitations and publication conditions
 
-Outputs are saved per scenario/seed and can be resumed. For the exact control-run replay and audit, run all commands and compare to `final_analysis/EXPERIMENT_MANIFEST.json`. **Do not** delete or modify archived results in the published branch; use a separate working branch or copy for a fresh run.
-
-## Principal numerical findings (descriptive)
-
-- PG-JMADKFC mean ARI: MTBLS161 **0.1511**, MTBLS404 **0.0231**, Human Cachexia **0.1595**.
-- Adaptive-kernel vs global-bandwidth ablation: overall mean ARI **0.1112 vs 0.0750**.
-- Masked observed-entry reconstruction vs zero-target ablation: **0.1112 vs 0.0934**.
-- Without gradient guard: **0.1239** overall mean ARI, with dataset-dependent trade-offs.
-- Masked-entry completion RMSE: PG-JMADKFC **1.1038**, MICE **0.8982**.
-
-Do not claim universal superiority, independent validation of biological markers, or independently replicated cohorts on the basis of repeated seeds on the same three datasets.
-
-## Data and code citation
-
-Cite the associated Scientific Reports manuscript **only after publication** and cite the original data creators. The DOI and permanent repository release URL should be filled in once obtained. See `CITATION.cff` and `docs/CODE_AVAILABILITY.tex`. The repository itself is not yet publicly hosted; do not assert that it is already accessible before uploading it.
-
-## License and public release
-
-No license is assumed on behalf of the authors. Before publishing, the code owners should choose and add a software `LICENSE` file; see `docs/LICENSE_DECISION.md`. Third-party data retain their original terms, and data rehosting requires separate authorization if needed.
-
-## Known scope limits
-
-- Three binary-class source datasets; the two-prototype separation projection is not tested for multi-class cases.
-- Baseline hyperparameters are documented but not optimized under identical search budgets.
-- Simulated MAR/MNAR/MCAR do not demonstrate accuracy under instrument-confirmed natural missingness.
-- MTBLS161 and MTBLS404 source feature IDs are anonymized `M1`, `M2`, etc.; no validated chemical mapping is included.
-- Phenotype associations and prototype/observed-profile correlations are **not** independent biochemical validation.
-- Friedman/Wilcoxon analysis across 18 scenarios is exploratory because six scenarios reuse each of three source datasets.
-
-## Contact
-
-For correspondence about the research artifact, consult the corresponding author information in the manuscript. Please open a GitHub Issue for reproducibility questions after the repository is published.
+The numerical verification checks the supplied archive, not the identity of the original biological cohorts or the licensing of source data. Consult [DATA_PROVENANCE.md](DATA_PROVENANCE.md) before public redistribution. Modest absolute agreement, weaker MTBLS404 performance, severe structured missingness limitations and incomplete feature mapping remain material. No universal superiority or external biological validation is claimed. The original raw source files and some historical baseline-search outcomes are not supplied in this archive. Historical draft documents are not the final paper or an additional source of final claims. The December 27 release only updates documentation and verification utilities; all model sources, fixed configurations, fit archives and numerical results remain unchanged from the earlier Round 2 package. Private review correspondence and internal response drafts are excluded. No license for third-party data or code is inferred; the repository owner should retain existing applicable notices and confirm redistribution permissions.

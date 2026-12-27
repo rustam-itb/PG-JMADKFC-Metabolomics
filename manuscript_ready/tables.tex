@@ -1,0 +1,143 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean clustering performance on 100 matched conditions per method (five cohorts, MAR/MNAR 20\%, ten seed blocks).}\label{tab:z01-benchmark}
+\begin{tabular}{lrrr}
+\toprule
+Method & ARI & NMI & ACC \\
+\midrule
+PG-JMADKFC & 0.101585 & 0.082593 & 0.655028 \\
+MICE+DEC & 0.081042 & 0.081883 & 0.648879 \\
+KNN+DEC & 0.078161 & 0.078923 & 0.645809 \\
+DEC & 0.076079 & 0.077326 & 0.646452 \\
+KNN+DFCM & 0.071837 & 0.064337 & 0.633339 \\
+VKFCM-K-LP-PDS & 0.071041 & 0.065102 & 0.629147 \\
+MICE+DFCM & 0.069757 & 0.060965 & 0.632085 \\
+VKFCM-K-LP-OCS & 0.067760 & 0.061756 & 0.618068 \\
+DFCM & 0.063910 & 0.055813 & 0.629695 \\
+KFCM & 0.052342 & 0.052640 & 0.613130 \\
+FCM-OCS & 0.047941 & 0.047304 & 0.608368 \\
+FCM-PDS & 0.046987 & 0.047168 & 0.604348 \\
+FCM-MICE & 0.044391 & 0.044870 & 0.599171 \\
+FCM-Mean & 0.044281 & 0.045481 & 0.602691 \\
+FCM-Median & 0.043798 & 0.045499 & 0.602735 \\
+FCM-KNN & 0.043482 & 0.043588 & 0.601582 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Dataset-specific ARI on the primary confirmation panel.}\label{tab:z01-dataset}
+\begin{tabular}{lrlrr}
+\toprule
+dataset & ARI & best\_baseline & baseline\_ARI & ARI\_rank \\
+\midrule
+MTBLS161 & 0.154095 & VKFCM-K-LP-OCS & 0.160395 & 2 \\
+MTBLS404 & 0.035920 & KNN+DEC & 0.074110 & 16 \\
+ST000688 & 0.021916 & DFCM & 0.014290 & 1 \\
+Human Cachexia & 0.166062 & KNN+DEC & 0.175451 & 3 \\
+Plasma NMR & 0.129931 & MICE+DEC & 0.105479 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Paired ARI contrasts; confidence intervals describe seed-block variability conditional on the five cohorts. Holm correction over 15 contrasts.}\label{tab:z01-stat}
+\begin{tabular}{lrrrr}
+\toprule
+baseline & delta\_ARI & CI\_bootstrap\_seed\_low & CI\_bootstrap\_seed\_high & p\_Holm \\
+\midrule
+FCM-MICE & 0.057194 & 0.043947 & 0.068806 & 0.029297 \\
+FCM-KNN & 0.058103 & 0.045141 & 0.069297 & 0.029297 \\
+FCM-Median & 0.057787 & 0.046400 & 0.068087 & 0.029297 \\
+FCM-Mean & 0.057304 & 0.045882 & 0.067630 & 0.029297 \\
+FCM-OCS & 0.053644 & 0.042487 & 0.063113 & 0.029297 \\
+FCM-PDS & 0.054597 & 0.042468 & 0.065440 & 0.029297 \\
+KFCM & 0.049242 & 0.037467 & 0.059991 & 0.029297 \\
+VKFCM-K-LP-PDS & 0.030543 & 0.018914 & 0.041454 & 0.031250 \\
+VKFCM-K-LP-OCS & 0.033825 & 0.022318 & 0.044378 & 0.031250 \\
+MICE+DFCM & 0.031827 & 0.019911 & 0.044463 & 0.031250 \\
+DFCM & 0.037675 & 0.021534 & 0.052728 & 0.031250 \\
+KNN+DFCM & 0.029747 & 0.015561 & 0.043890 & 0.031250 \\
+DEC & 0.025506 & 0.011922 & 0.039446 & 0.031250 \\
+MICE+DEC & 0.020543 & 0.008213 & 0.032143 & 0.035156 \\
+KNN+DEC & 0.023423 & 0.009267 & 0.036841 & 0.035156 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Complete factorial diagnostic on 100 matched conditions; F11 reuses the primary confirmation results.}\label{tab:z01-factorial}
+\begin{tabular}{lrrrrr}
+\toprule
+method & ARI & NMI & ACC & RMSE & MAE \\
+\midrule
+F00 & 0.074560 & 0.064516 & 0.631228 & 1.281070 & 0.971670 \\
+F01 & 0.093978 & 0.077264 & 0.648773 & 1.281070 & 0.971670 \\
+F10 & 0.078751 & 0.066697 & 0.635406 & 0.946643 & 0.682319 \\
+F11 (PG-JMADKFC) & 0.101585 & 0.082593 & 0.655028 & 0.935872 & 0.674319 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Secondary exact seed-block sign-flip tests of three ARI factorial contrasts; Holm correction within this diagnostic family.}\label{tab:z01-factorial-contrasts}
+\begin{tabular}{lrrr}
+\toprule
+contrast & mean\_delta\_ARI & positive\_blocks & p\_Holm \\
+\midrule
+clustering\_given\_completion & 0.022834 & 9 & 0.017578 \\
+completion\_given\_clustering & 0.007607 & 8 & 0.046875 \\
+interaction & 0.003416 & 6 & 0.486328 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Stress diagnostic: six additional scenarios; best of five fixed external baselines, not the full panel.}\label{tab:z01-robustness}
+\begin{tabular}{lrrlr}
+\toprule
+mechanism & rate & ARI & best\_baseline & best\_baseline\_ARI \\
+\midrule
+BLOCK & 0.400000 & 0.072461 & MICE+DEC & 0.083598 \\
+CORRELATED & 0.400000 & 0.049241 & KNN+DFCM & 0.070489 \\
+MAR & 0.100000 & 0.112173 & KNN+DFCM & 0.096221 \\
+MAR & 0.300000 & 0.087495 & DEC & 0.090321 \\
+MNAR & 0.100000 & 0.119966 & KNN+DFCM & 0.074743 \\
+MNAR & 0.300000 & 0.067377 & KNN+DFCM & 0.069368 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Matched norm-cap comparison on the primary confirmation conditions; X03 denotes the internal no-cap control.}\label{tab:z01-safeguard}
+\begin{tabular}{lrrrrrrr}
+\toprule
+method & ARI & NMI & ACC & RMSE & MAE & observed\_mse & below\_floor \\
+\midrule
+X03 & 0.107754 & 0.086061 & 0.657567 & 0.927768 & 0.668124 & 0.160990 & 0.605969 \\
+PG-JMADKFC & 0.101585 & 0.082593 & 0.655028 & 0.935872 & 0.674319 & 0.081481 & 0.201368 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Structural prototype agreement and ranking stability across 18 stress fits per dataset.}\label{tab:z01-interpretability}
+\begin{tabular}{lrr}
+\toprule
+dataset & mean\_spearman & mean\_pairwise\_top5\_jaccard \\
+\midrule
+MTBLS161 & 0.700876 & 0.440891 \\
+MTBLS404 & 0.912082 & 0.217320 \\
+ST000688 & 0.603797 & 0.037841 \\
+Human Cachexia & 0.851233 & 0.204482 \\
+Plasma NMR & 0.742460 & 0.182436 \\
+\bottomrule
+\end{tabular}
+\end{table}

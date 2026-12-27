@@ -1,0 +1,32 @@
+{
+  "primary_fits": 1600,
+  "primary_conditions": 100,
+  "primary_methods": 16,
+  "significant_positive_ARI_contrasts": 15,
+  "factorial_fits": 400,
+  "new_factorial_controls": 300,
+  "development_estimator_fits": 210,
+  "guard_control_fits": 100,
+  "robustness_fits_including_internal_control": 630,
+  "cross_rate_evaluations": 960,
+  "strength_fits_including_reused": 90,
+  "recovery_only_SVD_fits_recomputed": 0,
+  "recovery_only_SVD_archived_rows": 100,
+  "prepared_matrices_verified": 5,
+  "scope": "Archived-fit and archived SVD-row verification; no model retraining, SVD replay or independent biological validation.",
+  "release_date": "2026-12-27",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "csv_tables_matching": 16,
+  "comparison_tolerances": {
+    "relative": 1e-11,
+    "absolute": 1e-13
+  },
+  "source": "Earlier Round 2 repository package; all common Z01 source and evidence files were byte-identical to the supplied final Z01 preparation archive, except the root README. No new training or tuning.",
+  "historical_smoke_test": "See replay_smoke_test.json; the two reported exact fixed-fit checks were performed in the earlier release, not repeated in this release.",
+  "limitations": "No fresh neural fits, no fresh SVD fits, no external source-dataset or redistribution permission verification."
+}

@@ -1,0 +1,18 @@
+{
+  "dataset": "plasma_nmr",
+  "source_url": "https://api2.xialab.ca/api/download/metaboanalyst/plasma_nmr.csv",
+  "source_sha256": "7a316c25c0246483e8733ac5d43ccdaeaa310865626838907f46fd7be28e26ae",
+  "prepared_sha256": "6049b1ea9c4897d55978746896c0a40ac37952e80c110155d3f53f93c098ad44",
+  "n": 90,
+  "d": 41,
+  "classes": {
+    "0": 60,
+    "1": 30
+  },
+  "label_mapping": {
+    "0": 0,
+    "1": 1
+  },
+  "orientation": "rows",
+  "provenance_note": "User-supplied MetaboAnalyst example; one incomplete feature excluded label-blind; original hash in plasma_feature_filter.json; original cohort and prior imputation status not independently established."
+}

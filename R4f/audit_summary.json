@@ -1,0 +1,146 @@
+{
+  "archive_entries": 172,
+  "archive_matches": 172,
+  "local_matches": 155,
+  "local_mismatches": [
+    {
+      "stage": "4b",
+      "file": "analysis.log",
+      "expected": "922462b015594bfd6c4a19f65a1bc22d02879596bceed2ebda20788066b84cb2",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "analysis_precompletion_sha256.txt",
+      "expected": "b1bdcc61e487932d7d856d78278aa1f29a679777dedc8a3c3b7193b9e31a7f2f",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "archived_environment.json",
+      "expected": "1842fa56f9f92a00b2657110c29255a0234a5b23cfa97e0ce60fa3804dfbb0fe",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "candidate_audit.json",
+      "expected": "8b79d64a5acfb0dfe9745d659e6de73e956f4decb5cfac1fe9ca48e4c5083b79",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "environment_current.json",
+      "expected": "1842fa56f9f92a00b2657110c29255a0234a5b23cfa97e0ce60fa3804dfbb0fe",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "environment_lock.json",
+      "expected": "dbfa61920fa3641d6f7fec9a2dce57ed54602dbd7653eeffd1a6a0536940f74a",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "initial_failure.log",
+      "expected": "316ba0d367aea3eff3399b4f877f58170a32d77921bad3ed4c165bf368c665b4",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "launch.py",
+      "expected": "f1f4d2586a4d67b34bfc8bc36840c7ae57b9e4c7dd57250856d3021fd810782b",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "locked_baselines.json",
+      "expected": "6728c7bbde9727ec44e152835b1ac6218d7609e2d2cd2bc6df4ee1fe78d0ca00",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "make_figures.py",
+      "expected": "131dd82c4ff3dcd4d30baa5b86fca90aa6808dd12c1c70af485d2ee827d626cf",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "prefit_sha256.txt",
+      "expected": "960d88f5551dfdc2ebef39a2771be80c4ba8e2ce7c8a62d5f47aa9f0e9c22355",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "preflight.json",
+      "expected": "0f9c78e4449a93c0d9e68a3fe2daa5c85186283cd80ffd06df26fd2a2f7819e1",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "preflight.py",
+      "expected": "79bd6e22fe08b6ee37426c85c2b0cc9674a3a77794448d99de234e303bf29321",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "provisional_SC_lock.json",
+      "expected": "2a5410e5c1cdd876ef30d3fd963e414ac125ac07551a3770a9775c7f9f07ac82",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "repair_sha256.txt",
+      "expected": "b6857b7a71df4e6e7ba4208f2a8bb5763f9ff22cf279349e37be1bef50eada51",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "run.log",
+      "expected": "e0cc2eaabce7986ef436206aa2bf9c785bcb24f1da4b6db03b6fa11b6ff4df92",
+      "archive_match": true,
+      "local_match": false
+    },
+    {
+      "stage": "4b",
+      "file": "run_b_initial.py",
+      "expected": "7467364c411401e8b5d392abb553e0359c7edc13bb4bc103cc147dbe87199f7a",
+      "archive_match": true,
+      "local_match": false
+    }
+  ],
+  "matched_GI_baseline_records": 4500,
+  "SC_cross_stage_checks": [
+    {
+      "stage": "4b",
+      "matched": 300,
+      "maximum_metric_difference": 0.0
+    },
+    {
+      "stage": "4c",
+      "matched": 300,
+      "maximum_metric_difference": 0.0
+    },
+    {
+      "stage": "4e",
+      "matched": 300,
+      "maximum_metric_difference": 0.0
+    }
+  ],
+  "new_training_fits": 0,
+  "scope": "retrospective diagnostic on already studied cohorts, not confirmation or selection"
+}

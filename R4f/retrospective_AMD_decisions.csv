@@ -1,0 +1,13 @@
+candidate,scope,loss,not_significant,win
+GI_full,MTBLS161,0,5,10
+GI_full,MTBLS404,12,3,0
+GI_full,ST000688,0,4,11
+GI_full,human_cachexia,0,11,4
+GI_full,overall,0,0,15
+GI_full,plasma_nmr,0,3,12
+SC,MTBLS161,0,5,10
+SC,MTBLS404,14,1,0
+SC,ST000688,0,4,11
+SC,human_cachexia,0,15,0
+SC,overall,0,6,9
+SC,plasma_nmr,0,4,11

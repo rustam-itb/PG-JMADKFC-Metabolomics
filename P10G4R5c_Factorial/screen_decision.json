@@ -1,0 +1,35 @@
+{
+  "eligible_cells": [
+    "I1_mu1_k0.75",
+    "I3_mu1_k0.75",
+    "I3_mu0.1_k0.75",
+    "I1_mu1_k1",
+    "I3_mu1_k1",
+    "I3_mu0.1_k1",
+    "I1_mu0.1_k1"
+  ],
+  "screening_recommendation": "I1_mu1_k0.75",
+  "confirmation_not_run": true,
+  "reference": {
+    "E_C": 1.7106817363665128,
+    "E_m": 0.5372157968845919,
+    "C0": 0.04911465351569629,
+    "m0": 0.15087450651425738,
+    "C_final": 0.17979388873227367,
+    "m_final": 0.28591380160810786,
+    "holdout_RMSE": 0.8777550248713115,
+    "observed_mse": 0.13185805983754587,
+    "below_floor": 0.37208333706690205,
+    "min_cluster": 43.333333333333336,
+    "mean_scale": 0.45796259678695805,
+    "variance_criterion": 0.8361111111111111,
+    "influence_criterion": 0.7797222222222222,
+    "actual_variance_nonincrease": 0.44277777777777777,
+    "actual_influence_nonincrease": 0.6972222222222223
+  },
+  "fits": 234,
+  "successful": 234,
+  "non_success": 0,
+  "warnings": 0,
+  "degenerate_partitions": 0
+}

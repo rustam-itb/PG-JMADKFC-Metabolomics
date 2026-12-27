@@ -1,0 +1,108 @@
+{
+  "scope": "Two fresh fixed-configuration primary fits, not a full model rerun.",
+  "python": "3.13.5",
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3"
+  },
+  "checks": [
+    {
+      "job": {
+        "dataset": "MTBLS161",
+        "mechanism": "MAR",
+        "rate": 0.2,
+        "seed": 120011,
+        "method": "FCM-Mean"
+      },
+      "status": "success",
+      "mask_hash_matches": true,
+      "source_hash_matches": true,
+      "hard_predictions_identical": true,
+      "metrics": {
+        "ARI": {
+          "replayed": 0.06701934732667422,
+          "archived": 0.06701934732667422,
+          "absolute_difference": 0.0
+        },
+        "NMI": {
+          "replayed": 0.08620462212764836,
+          "archived": 0.08620462212764836,
+          "absolute_difference": 0.0
+        },
+        "ACC": {
+          "replayed": 0.6440677966101694,
+          "archived": 0.6440677966101694,
+          "absolute_difference": 0.0
+        },
+        "RMSE": {
+          "replayed": 1.125567126638423,
+          "archived": 1.125567126638423,
+          "absolute_difference": 0.0
+        },
+        "MAE": {
+          "replayed": 0.8431406112157809,
+          "archived": 0.8431406112157809,
+          "absolute_difference": 0.0
+        }
+      }
+    },
+    {
+      "job": {
+        "dataset": "MTBLS161",
+        "mechanism": "MAR",
+        "rate": 0.2,
+        "seed": 120011,
+        "method": "Z01"
+      },
+      "status": "success",
+      "mask_hash_matches": true,
+      "source_hash_matches": true,
+      "hard_predictions_identical": true,
+      "metrics": {
+        "ARI": {
+          "replayed": 0.048098320857778674,
+          "archived": 0.048098320857778674,
+          "absolute_difference": 0.0
+        },
+        "NMI": {
+          "replayed": 0.03697495150483954,
+          "archived": 0.03697495150483954,
+          "absolute_difference": 0.0
+        },
+        "ACC": {
+          "replayed": 0.6271186440677966,
+          "archived": 0.6271186440677966,
+          "absolute_difference": 0.0
+        },
+        "RMSE": {
+          "replayed": 0.9481993725221574,
+          "archived": 0.9481993725221571,
+          "absolute_difference": 2.220446049250313e-16
+        },
+        "MAE": {
+          "replayed": 0.6973408385994976,
+          "archived": 0.6973408385994976,
+          "absolute_difference": 0.0
+        },
+        "observed_mse": {
+          "replayed": 0.010802970509354299,
+          "archived": 0.010802970509354299,
+          "absolute_difference": 0.0
+        },
+        "below_floor": {
+          "replayed": 0.1535714340955019,
+          "archived": 0.1535714340955019,
+          "absolute_difference": 0.0
+        },
+        "omega": {
+          "replayed": 0.49563207156825895,
+          "archived": 0.49563207156825884,
+          "absolute_difference": 1.1102230246251565e-16
+        }
+      }
+    }
+  ]
+}
